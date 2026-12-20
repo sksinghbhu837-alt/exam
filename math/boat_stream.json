@@ -1,0 +1,752 @@
+[
+  {
+    "question": "यदि शांत जल में नाव की चाल 10 km/h और धारा की चाल 2 km/h हो, तो धारा की दिशा में (Downstream) नाव की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 km/h",
+        "image": ""
+      },
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "12 km/h",
+        "image": ""
+      },
+      {
+        "text": "14 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "धारा की दिशा में चाल = नाव + धारा = 10 + 2 = 12 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि शांत जल में नाव की चाल 12 km/h और धारा की चाल 3 km/h हो, तो धारा के विपरीत (Upstream) नाव की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "9 km/h",
+        "image": ""
+      },
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "15 km/h",
+        "image": ""
+      },
+      {
+        "text": "16 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "धारा के विपरीत चाल = नाव - धारा = 12 - 3 = 9 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा की दिशा में 16 km/h और विपरीत दिशा में 10 km/h की चाल से चलती है। शांत जल में नाव की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "12 km/h",
+        "image": ""
+      },
+      {
+        "text": "13 km/h",
+        "image": ""
+      },
+      {
+        "text": "14 km/h",
+        "image": ""
+      },
+      {
+        "text": "15 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "नाव की चाल = (Down + Up) / 2 = (16 + 10) / 2 = 13 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "उपरोक्त प्रश्न में (अनुकूल 16 km/h, प्रतिकूल 10 km/h) धारा की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "धारा की चाल = (Down - Up) / 2 = (16 - 10) / 2 = 3 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक तैराक की चाल शांत जल में 8 km/h है। यदि धारा की चाल 2 km/h हो, तो वह 30 km की दूरी धारा की दिशा में कितने घंटे में तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अनुकूल चाल = 8+2 = 10 km/h। समय = 30/10 = 3 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा के विपरीत 24 km की दूरी 4 घंटे में तय करती है। प्रतिकूल चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "6 km/h",
+        "image": ""
+      },
+      {
+        "text": "7 km/h",
+        "image": ""
+      },
+      {
+        "text": "8 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "24 / 4 = 6 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा के अनुकूल 2 घंटे में 20 km जाती है और प्रतिकूल 2 घंटे में 12 km। धारा की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "अनुकूल = 10, प्रतिकूल = 6। धारा = (10-6)/2 = 2 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "शांत जल में एक नाव की चाल 15 km/h है और धारा की चाल 5 km/h है। धारा के विपरीत 40 km जाने में कितना समय लगेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रतिकूल चाल = 15-5 = 10 km/h। समय = 40/10 = 4 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक व्यक्ति धारा की दिशा में 18 km/h और विपरीत में 12 km/h की चाल से तैरता है। शांत जल में उसकी चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "14 km/h",
+        "image": ""
+      },
+      {
+        "text": "15 km/h",
+        "image": ""
+      },
+      {
+        "text": "16 km/h",
+        "image": ""
+      },
+      {
+        "text": "17 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(18 + 12)/2 = 15 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव की चाल धारा के अनुकूल 14 km/h और धारा की चाल 2 km/h है। धारा के विपरीत नाव की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 km/h",
+        "image": ""
+      },
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "12 km/h",
+        "image": ""
+      },
+      {
+        "text": "16 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "शांत जल में नाव = 12 km/h। प्रतिकूल = 12 - 2 = 10 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा की दिशा में 20 km/h से 3 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "50 km",
+        "image": ""
+      },
+      {
+        "text": "60 km",
+        "image": ""
+      },
+      {
+        "text": "70 km",
+        "image": ""
+      },
+      {
+        "text": "80 km",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 × 3 = 60 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि शांत जल में नाव की चाल 6 km/h और धारा की चाल 6 km/h हो, तो धारा के विपरीत नाव की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "0 km/h",
+        "image": ""
+      },
+      {
+        "text": "6 km/h",
+        "image": ""
+      },
+      {
+        "text": "12 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "6 - 6 = 0 km/h (नाव आगे नहीं बढ़ पाएगी)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव 4 घंटे में धारा के अनुकूल 36 km जाती है। अनुकूल चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 km/h",
+        "image": ""
+      },
+      {
+        "text": "9 km/h",
+        "image": ""
+      },
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "12 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "36 / 4 = 9 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक तैराक धारा के विपरीत 15 km/h की चाल से और शांत जल में 20 km/h की चाल से तैरता है। धारा की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "6 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "20 - 15 = 5 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा के अनुकूल 10 km/h और प्रतिकूल 4 km/h चलती है। धारा की चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "7 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(10 - 4) / 2 = 3 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "शांत जल में नाव की चाल 10 km/h है। यदि धारा की चाल 4 km/h हो, तो 28 km जाने और वापस आने में कुल कितना समय लगेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6 घंटे",
+        "image": ""
+      },
+      {
+        "text": "6⅔ घंटे",
+        "image": ""
+      },
+      {
+        "text": "7 घंटे",
+        "image": ""
+      },
+      {
+        "text": "8 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समय = 28/14 + 28/6 = 2 + 4⅔ = 6⅔ घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा की दिशा में 25 km/h और विपरीत दिशा में 15 km/h चलती है। शांत जल में नाव की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "18 km/h",
+        "image": ""
+      },
+      {
+        "text": "20 km/h",
+        "image": ""
+      },
+      {
+        "text": "22 km/h",
+        "image": ""
+      },
+      {
+        "text": "24 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(25 + 15) / 2 = 20 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक तैराक धारा के साथ 20 km जाने में 2 घंटे लेता है और वापस आने में 4 घंटे। धारा की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2.5 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "7.5 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "अनुकूल=10, प्रतिकूल=5। धारा = (10-5)/2 = 2.5 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि धारा की चाल 3 km/h है और नाव की चाल धारा के अनुकूल 15 km/h है, तो शांत जल में नाव की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "12 km/h",
+        "image": ""
+      },
+      {
+        "text": "15 km/h",
+        "image": ""
+      },
+      {
+        "text": "18 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "15 - 3 = 12 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा के विपरीत 3 घंटे में 18 km चलती है। प्रतिकूल चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "6 km/h",
+        "image": ""
+      },
+      {
+        "text": "7 km/h",
+        "image": ""
+      },
+      {
+        "text": "8 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "18 / 3 = 6 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "अनुकूल चाल और प्रतिकूल चाल का अंतर सदैव किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "धारा की चाल",
+        "image": ""
+      },
+      {
+        "text": "2 × धारा की चाल",
+        "image": ""
+      },
+      {
+        "text": "नाव की चाल",
+        "image": ""
+      },
+      {
+        "text": "2 × नाव की चाल",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(B+S) - (B-S) = 2S।",
+    "solution_image": ""
+  },
+  {
+    "question": "अनुकूल चाल और प्रतिकूल चाल का योग किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "नाव की चाल",
+        "image": ""
+      },
+      {
+        "text": "2 × नाव की चाल",
+        "image": ""
+      },
+      {
+        "text": "2 × धारा की चाल",
+        "image": ""
+      },
+      {
+        "text": "धारा की चाल",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(B+S) + (B-S) = 2B।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव 12 km/h से अनुकूल और 8 km/h से प्रतिकूल चलती है। 2 घंटे में वह शांत जल में कितनी दूर जाएगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "16 km",
+        "image": ""
+      },
+      {
+        "text": "20 km",
+        "image": ""
+      },
+      {
+        "text": "24 km",
+        "image": ""
+      },
+      {
+        "text": "30 km",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "नाव की चाल = (12+8)/2 = 10 km/h। 2 घंटे में दूरी = 20 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नदी की धारा 4 km/h की चाल से बह रही है। एक नाव शांत जल में 10 km/h से चलती है। अनुकूल 42 km जाने में कितना समय लगेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अनुकूल चाल = 14 km/h। समय = 42/14 = 3 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव प्रतिकूल 10 km जाने में 5 घंटे लेती है। यदि धारा की चाल 1 km/h हो, तो शांत जल में नाव की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रतिकूल चाल = 2 km/h। नाव = 2 + 1 = 3 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि नाव की चाल 20 km/h और धारा की चाल 5 km/h है, तो अनुकूल और प्रतिकूल चाल का अनुपात क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4 : 3",
+        "image": ""
+      },
+      {
+        "text": "5 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 2",
+        "image": ""
+      },
+      {
+        "text": "5 : 4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(20+5) : (20-5) = 25 : 15 = 5 : 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक तैराक धारा के अनुकूल 15 km की दूरी 1 घंटे में तय करता है। यदि धारा की चाल 3 km/h है, तो प्रतिकूल 9 km जाने में कितना समय लगेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1 घंटा",
+        "image": ""
+      },
+      {
+        "text": "1.5 घंटे",
+        "image": ""
+      },
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "2.5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "नाव = 12 km/h। प्रतिकूल = 9 km/h। समय = 9/9 = 1 घंटा।",
+    "solution_image": ""
+  },
+  {
+    "question": "शांत जल में एक नाव की चाल 11 km/h है और प्रतिकूल चाल 7 km/h है। धारा की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "3 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "11 - 7 = 4 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक नाव धारा की दिशा में 50 km की दूरी 2.5 घंटे में तय करती है। अनुकूल चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "15 km/h",
+        "image": ""
+      },
+      {
+        "text": "20 km/h",
+        "image": ""
+      },
+      {
+        "text": "25 km/h",
+        "image": ""
+      },
+      {
+        "text": "30 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "50 / 2.5 = 20 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि धारा की दिशा में चाल 22 km/h और शांत जल में नाव की चाल 18 km/h हो, तो धारा की चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "4 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "6 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "22 - 18 = 4 km/h।",
+    "solution_image": ""
+  }
+]
