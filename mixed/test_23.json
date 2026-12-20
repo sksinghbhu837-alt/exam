@@ -1,0 +1,502 @@
+[
+  {
+    "question": "एक वस्तु ₹900 में खरीदकर ₹720 में बेची गई। हानि प्रतिशत क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "15%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "10%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "हानि = 180। हानि% = (180/900)×100 = 20%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक आयत का परिमाप 36 सेमी और लंबाई 10 सेमी है। चौड़ाई क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "6 सेमी",
+        "image": ""
+      },
+      {
+        "text": "8 सेमी",
+        "image": ""
+      },
+      {
+        "text": "10 सेमी",
+        "image": ""
+      },
+      {
+        "text": "12 सेमी",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2(10 + b) = 36 ⇒ 10 + b = 18 ⇒ b = 8 सेमी।",
+    "solution_image": ""
+  },
+  {
+    "question": "180 मीटर लंबी ट्रेन 18 सेकंड में एक खंभे को पार करती है। चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 m/s",
+        "image": ""
+      },
+      {
+        "text": "10 m/s",
+        "image": ""
+      },
+      {
+        "text": "12 m/s",
+        "image": ""
+      },
+      {
+        "text": "15 m/s",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चाल = 180 / 18 = 10 मीटर/सेकंड।",
+    "solution_image": ""
+  },
+  {
+    "question": "42 और 70 का HCF क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "42 = 14×3, 70 = 14×5 ⇒ HCF = 14।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x:y = 3:5 है, तो (2x+y) : (x+y) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "11:8",
+        "image": ""
+      },
+      {
+        "text": "9:8",
+        "image": ""
+      },
+      {
+        "text": "10:8",
+        "image": ""
+      },
+      {
+        "text": "12:8",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "x=3, y=5 रखने पर: (6+5):(3+5) = 11:8।",
+    "solution_image": ""
+  },
+  {
+    "question": "लुप्त संख्या ज्ञात कीजिए: 13, 17, 23, 29, 31, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "37",
+        "image": ""
+      },
+      {
+        "text": "39",
+        "image": ""
+      },
+      {
+        "text": "41",
+        "image": ""
+      },
+      {
+        "text": "43",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "31 के बाद अगली अभाज्य संख्या 37 है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'BAT' को 'CBU' लिखा जाए, तो 'RAT' को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "SBU",
+        "image": ""
+      },
+      {
+        "text": "QZU",
+        "image": ""
+      },
+      {
+        "text": "SBT",
+        "image": ""
+      },
+      {
+        "text": "RCT",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1: R→S, A→B, T→U ⇒ SBU।",
+    "solution_image": ""
+  },
+  {
+    "question": "रमेश उत्तर की ओर 6 किमी जाकर दाएं मुड़ता है। अब किस दिशा में है?",
+    "image": "",
+    "options": [
+      {
+        "text": "उत्तर",
+        "image": ""
+      },
+      {
+        "text": "पूर्व",
+        "image": ""
+      },
+      {
+        "text": "दक्षिण",
+        "image": ""
+      },
+      {
+        "text": "पश्चिम",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "उत्तर से दाएं मुड़ने पर पूर्व दिशा मिलती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम का चयन कीजिए: त्रिभुज, वर्ग, पंचभुज, गोला",
+    "image": "",
+    "options": [
+      {
+        "text": "त्रिभुज",
+        "image": ""
+      },
+      {
+        "text": "वर्ग",
+        "image": ""
+      },
+      {
+        "text": "पंचभुज",
+        "image": ""
+      },
+      {
+        "text": "गोला",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "गोला 3D वक्र आकृति है, बाकी समतल बहुभुज हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "घोड़ा : अस्तबल :: गाय : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "शेड/गौशाला",
+        "image": ""
+      },
+      {
+        "text": "दड़बा",
+        "image": ""
+      },
+      {
+        "text": "मांद",
+        "image": ""
+      },
+      {
+        "text": "पिंजरा",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "घोड़ा अस्तबल में और गाय गौशाला/शेड में रहती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "लेंस की क्षमता का SI मात्रक क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "मीटर",
+        "image": ""
+      },
+      {
+        "text": "डायोप्टर (Diopter)",
+        "image": ""
+      },
+      {
+        "text": "लक्स",
+        "image": ""
+      },
+      {
+        "text": "वाट",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "लेंस की क्षमता (P = 1/f) का मात्रक डायोप्टर (D) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "मनुष्य के शरीर में हीमोग्लोबिन में कौन सी धातु होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "तांबा",
+        "image": ""
+      },
+      {
+        "text": "लोहा (Iron)",
+        "image": ""
+      },
+      {
+        "text": "मैग्नीशियम",
+        "image": ""
+      },
+      {
+        "text": "जिंक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "हीमोग्लोबिन में लौह तत्व (Fe²⁺) पाया जाता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "अम्ल वर्षा (Acid Rain) के लिए मुख्य रूप से कौन सी गैसें जिम्मेदार हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "CO और CH₄",
+        "image": ""
+      },
+      {
+        "text": "SO₂ और NO₂",
+        "image": ""
+      },
+      {
+        "text": "O₃ और Cl₂",
+        "image": ""
+      },
+      {
+        "text": "He और Ne",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सल्फर डाइऑक्साइड और नाइट्रोजन ऑक्साइड जल से मिलकर अम्ल वर्षा करते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "किस विटामिन को 'सनशाइन विटामिन' कहा जाता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "विटामिन A",
+        "image": ""
+      },
+      {
+        "text": "विटामिन C",
+        "image": ""
+      },
+      {
+        "text": "विटामिन D",
+        "image": ""
+      },
+      {
+        "text": "विटामिन E",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "सूर्य के प्रकाश से बनने के कारण विटामिन D को सनशाइन विटामिन कहते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "मानव शरीर में सबसे बड़ी कोशिका कौन सी है?",
+    "image": "",
+    "options": [
+      {
+        "text": "तंत्रिका कोशिका (Neuron)",
+        "image": ""
+      },
+      {
+        "text": "अंडाणु",
+        "image": ""
+      },
+      {
+        "text": "शुक्राणु",
+        "image": ""
+      },
+      {
+        "text": "पेशी कोशिका",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "लंबाई की दृष्टि से तंत्रिका कोशिका (Neuron) सबसे बड़ी कोशिका है।",
+    "solution_image": ""
+  },
+  {
+    "question": "संविधान में 'एकल नागरिकता' (Single Citizenship) किस देश से ली गई है?",
+    "image": "",
+    "options": [
+      {
+        "text": "अमेरिका",
+        "image": ""
+      },
+      {
+        "text": "ब्रिटेन",
+        "image": ""
+      },
+      {
+        "text": "कनाडा",
+        "image": ""
+      },
+      {
+        "text": "आयरलैंड",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "भारत में एकल नागरिकता की अवधारणा ब्रिटेन से ली गई है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विश्व का सबसे बड़ा महाद्वीप कौन सा है?",
+    "image": "",
+    "options": [
+      {
+        "text": "अफ्रीका",
+        "image": ""
+      },
+      {
+        "text": "एशिया",
+        "image": ""
+      },
+      {
+        "text": "यूरोप",
+        "image": ""
+      },
+      {
+        "text": "उत्तर अमेरिका",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्षेत्रफल और जनसंख्या दोनों दृष्टि से एशिया सबसे बड़ा महाद्वीप है।",
+    "solution_image": ""
+  },
+  {
+    "question": "'रामचरितमानस' के रचयिता कौन हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "वाल्मीकि",
+        "image": ""
+      },
+      {
+        "text": "तुलसीदास",
+        "image": ""
+      },
+      {
+        "text": "वेदव्यास",
+        "image": ""
+      },
+      {
+        "text": "सूरदास",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अवधी भाषा में रचित 'रामचरितमानस' के रचयिता गोस्वामी तुलसीदास हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "काकोरी ट्रेन एक्शन किस वर्ष हुआ था?",
+    "image": "",
+    "options": [
+      {
+        "text": "1922",
+        "image": ""
+      },
+      {
+        "text": "1925",
+        "image": ""
+      },
+      {
+        "text": "1928",
+        "image": ""
+      },
+      {
+        "text": "1931",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "काकोरी ट्रेन एक्शन 9 अगस्त 1925 को हुआ था।",
+    "solution_image": ""
+  },
+  {
+    "question": "भारत में राष्ट्रीय विज्ञान दिवस कब मनाया जाता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "28 फरवरी",
+        "image": ""
+      },
+      {
+        "text": "15 मार्च",
+        "image": ""
+      },
+      {
+        "text": "5 जून",
+        "image": ""
+      },
+      {
+        "text": "11 मई",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "सी.वी. रमन के रमन प्रभाव की खोज के सम्मान में 28 फरवरी को विज्ञान दिवस मनाया जाता है।",
+    "solution_image": ""
+  }
+]

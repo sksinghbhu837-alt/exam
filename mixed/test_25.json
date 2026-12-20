@@ -1,0 +1,502 @@
+[
+  {
+    "question": "यदि 6 दर्जन केलों का मूल्य ₹240 है, तो 1 दर्जन केले का मूल्य क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹30",
+        "image": ""
+      },
+      {
+        "text": "₹40",
+        "image": ""
+      },
+      {
+        "text": "₹50",
+        "image": ""
+      },
+      {
+        "text": "₹60",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "240 / 6 = ₹40।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग का क्षेत्रफल 225 वर्ग सेमी है। इसकी भुजा क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "12 सेमी",
+        "image": ""
+      },
+      {
+        "text": "15 सेमी",
+        "image": ""
+      },
+      {
+        "text": "18 सेमी",
+        "image": ""
+      },
+      {
+        "text": "20 सेमी",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√225 = 15 सेमी।",
+    "solution_image": ""
+  },
+  {
+    "question": "√225 + √169 - √64 का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "22",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "26",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "15 + 13 - 8 = 20? रुको: 15 + 13 = 28; 28 - 8 = 20। सही विकल्प 20 (index 0)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 3/4 + 1/2 = ?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "5/4",
+        "image": ""
+      },
+      {
+        "text": "4/6",
+        "image": ""
+      },
+      {
+        "text": "3/2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(3 + 2)/4 = 5/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक माता की आयु उसकी पुत्री की आयु से 24 वर्ष अधिक है। यदि पुत्री 10 वर्ष की है, तो माता की आयु क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "30 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "34 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "36 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "40 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10 + 24 = 34 वर्ष।",
+    "solution_image": ""
+  },
+  {
+    "question": "श्रृंखला को पूरा कीजिए: 90, 80, 70, 60, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "45",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "55",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पद में 10 घटाया जा रहा है: 60 - 10 = 50।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'STAR' को 'RATS' लिखा जाए, तो 'FLOW' को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "WOLF",
+        "image": ""
+      },
+      {
+        "text": "WFLO",
+        "image": ""
+      },
+      {
+        "text": "OLFW",
+        "image": ""
+      },
+      {
+        "text": "FLWO",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "अक्षरों को उल्टे क्रम में लिखा गया है: FLOW → WOLF।",
+    "solution_image": ""
+  },
+  {
+    "question": "मधुमक्खी : शहद :: गाय : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "दूध",
+        "image": ""
+      },
+      {
+        "text": "ऊनी कपड़ा",
+        "image": ""
+      },
+      {
+        "text": "मोम",
+        "image": ""
+      },
+      {
+        "text": "रेशम",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "मधुमक्खी से शहद और गाय से दूध मिलता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम का चयन कीजिए: रविवार, सोमवार, बुधवार, अगस्त",
+    "image": "",
+    "options": [
+      {
+        "text": "रविवार",
+        "image": ""
+      },
+      {
+        "text": "सोमवार",
+        "image": ""
+      },
+      {
+        "text": "बुधवार",
+        "image": ""
+      },
+      {
+        "text": "अगस्त",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "अगस्त महीना है, बाकी सप्ताह के दिन हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "M, N की बहन है। N, O का भाई है। M का O से क्या संबंध है?",
+    "image": "",
+    "options": [
+      {
+        "text": "बहन",
+        "image": ""
+      },
+      {
+        "text": "मां",
+        "image": ""
+      },
+      {
+        "text": "चाची",
+        "image": ""
+      },
+      {
+        "text": "भाई",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "M, O की बहन है।",
+    "solution_image": ""
+  },
+  {
+    "question": "कंप्यूटर में BIOS का पूर्ण रूप क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "Basic Input Output System",
+        "image": ""
+      },
+      {
+        "text": "Binary Input Output System",
+        "image": ""
+      },
+      {
+        "text": "Basic Internal Operating System",
+        "image": ""
+      },
+      {
+        "text": "Base Input System",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "BIOS का पूरा नाम Basic Input Output System है।",
+    "solution_image": ""
+  },
+  {
+    "question": "मीथेन गैस का रासायनिक सूत्र क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "CH₄",
+        "image": ""
+      },
+      {
+        "text": "C₂H₆",
+        "image": ""
+      },
+      {
+        "text": "CO",
+        "image": ""
+      },
+      {
+        "text": "C₃H₈",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "मीथेन सरलतम एल्केन है जिसका सूत्र CH₄ है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विद्युत बल्ब में सामान्यतः कौन सी अक्रिय गैस भरी जाती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "ऑक्सीजन",
+        "image": ""
+      },
+      {
+        "text": "नाइट्रोजन/आर्गन",
+        "image": ""
+      },
+      {
+        "text": "हाइड्रोजन",
+        "image": ""
+      },
+      {
+        "text": "क्लोरीन",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "फिलामेंट के ऑक्सीकरण को रोकने के लिए आर्गन या नाइट्रोजन गैस भरी जाती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "गतिज ऊर्जा (Kinetic Energy) का सूत्र क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "mgh",
+        "image": ""
+      },
+      {
+        "text": "½mv²",
+        "image": ""
+      },
+      {
+        "text": "ma",
+        "image": ""
+      },
+      {
+        "text": "Fd",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "गतिज ऊर्जा KE = ½mv² होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "पृथ्वी का प्राकृतिक उपग्रह कौन सा है?",
+    "image": "",
+    "options": [
+      {
+        "text": "सूर्य",
+        "image": ""
+      },
+      {
+        "text": "चंद्रमा",
+        "image": ""
+      },
+      {
+        "text": "मंगल",
+        "image": ""
+      },
+      {
+        "text": "फैबोस",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चंद्रमा पृथ्वी का एकमात्र प्राकृतिक उपग्रह है।",
+    "solution_image": ""
+  },
+  {
+    "question": "भारत में मुख्य चुनाव आयुक्त का कार्यकाल सामान्यतः कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "6 वर्ष या 65 वर्ष की आयु",
+        "image": ""
+      },
+      {
+        "text": "4 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "3 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "मुख्य चुनाव आयुक्त का कार्यकाल 6 वर्ष या 65 वर्ष की आयु (जो पहले हो) तक होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "चौरी-चौरा कांड किस वर्ष हुआ था?",
+    "image": "",
+    "options": [
+      {
+        "text": "1919",
+        "image": ""
+      },
+      {
+        "text": "1922",
+        "image": ""
+      },
+      {
+        "text": "1927",
+        "image": ""
+      },
+      {
+        "text": "1930",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4 फरवरी 1922 को गोरखपुर के चौरी-चौरा में यह घटना हुई थी।",
+    "solution_image": ""
+  },
+  {
+    "question": "नर्मदा नदी कहाँ गिरती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "बंगाल की खाड़ी",
+        "image": ""
+      },
+      {
+        "text": "अरब सागर",
+        "image": ""
+      },
+      {
+        "text": "हिंद महासागर",
+        "image": ""
+      },
+      {
+        "text": "कच्छ का रण",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "पश्चिम की ओर बहने वाली नर्मदा नदी अरब सागर में गिरती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "'कुचिपुड़ी' किस राज्य का शास्त्रीय नृत्य है?",
+    "image": "",
+    "options": [
+      {
+        "text": "तमिलनाडु",
+        "image": ""
+      },
+      {
+        "text": "आंध्र प्रदेश",
+        "image": ""
+      },
+      {
+        "text": "केरल",
+        "image": ""
+      },
+      {
+        "text": "ओडिशा",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुचिपुड़ी आंध्र प्रदेश का प्रसिद्ध शास्त्रीय नृत्य है।",
+    "solution_image": ""
+  },
+  {
+    "question": "भारत में 'अंतर्राष्ट्रीय योग दिवस' का विचार किसने रखा था?",
+    "image": "",
+    "options": [
+      {
+        "text": "डॉ. मनमोहन सिंह",
+        "image": ""
+      },
+      {
+        "text": "नरेंद्र मोदी",
+        "image": ""
+      },
+      {
+        "text": "ए.पी.जे. अब्दुल कलाम",
+        "image": ""
+      },
+      {
+        "text": "प्रणब मुखर्जी",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2014 में संयुक्त राष्ट्र महासभा में प्रधानमंत्री नरेंद्र मोदी ने इसका प्रस्ताव रखा था।",
+    "solution_image": ""
+  }
+]
