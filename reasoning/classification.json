@@ -1,0 +1,752 @@
+[
+  {
+    "question": "निम्नलिखित में से विषम (Odd one out) को चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "सेब",
+        "image": ""
+      },
+      {
+        "text": "केला",
+        "image": ""
+      },
+      {
+        "text": "आम",
+        "image": ""
+      },
+      {
+        "text": "आलू",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "सेब, केला और आम फल हैं, जबकि आलू एक सब्जी (तना) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम संख्या को चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "9, 16 और 25 पूर्ण वर्ग संख्याएँ हैं, जबकि 30 नहीं है।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्न में से अलग कौन है?",
+    "image": "",
+    "options": [
+      {
+        "text": "गंगा",
+        "image": ""
+      },
+      {
+        "text": "यमुना",
+        "image": ""
+      },
+      {
+        "text": "गोदावरी",
+        "image": ""
+      },
+      {
+        "text": "हिमालय",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "गंगा, यमुना और गोदावरी नदियाँ हैं, जबकि हिमालय एक पर्वत श्रृंखला है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम को चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "जनवरी",
+        "image": ""
+      },
+      {
+        "text": "मार्च",
+        "image": ""
+      },
+      {
+        "text": "मई",
+        "image": ""
+      },
+      {
+        "text": "अप्रैल",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "जनवरी, मार्च और मई में 31 दिन होते हैं, जबकि अप्रैल में 30 दिन होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम अक्षर समूह को चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "A",
+        "image": ""
+      },
+      {
+        "text": "E",
+        "image": ""
+      },
+      {
+        "text": "I",
+        "image": ""
+      },
+      {
+        "text": "B",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "A, E और I स्वर (Vowels) हैं, जबकि B एक व्यंजन (Consonant) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्न में से कौन सा अलग है?",
+    "image": "",
+    "options": [
+      {
+        "text": "वृत्त",
+        "image": ""
+      },
+      {
+        "text": "वर्ग",
+        "image": ""
+      },
+      {
+        "text": "त्रिभुज",
+        "image": ""
+      },
+      {
+        "text": "घन",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "वृत्त, वर्ग और त्रिभुज 2D आकृतियाँ हैं, जबकि घन एक 3D आकृति है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम संख्या ज्ञात कीजिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "2, 3 और 5 अभाज्य संख्याएँ हैं, जबकि 9 एक भाज्य संख्या है।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्नलिखित में से बेमेल शब्द चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "कार",
+        "image": ""
+      },
+      {
+        "text": "बस",
+        "image": ""
+      },
+      {
+        "text": "ट्रक",
+        "image": ""
+      },
+      {
+        "text": "नाव",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "कार, बस और ट्रक सड़क पर चलते हैं, जबकि नाव पानी में चलती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "ताँबा",
+        "image": ""
+      },
+      {
+        "text": "लोहा",
+        "image": ""
+      },
+      {
+        "text": "एल्युमीनियम",
+        "image": ""
+      },
+      {
+        "text": "लकड़ी",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "ताँबा, लोहा और एल्युमीनियम धातुएँ हैं, जबकि लकड़ी नहीं है।",
+    "solution_image": ""
+  },
+  {
+    "question": "अलग विकल्प चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "आँख",
+        "image": ""
+      },
+      {
+        "text": "कान",
+        "image": ""
+      },
+      {
+        "text": "नाक",
+        "image": ""
+      },
+      {
+        "text": "हृदय",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "आँख, कान और नाक बाहरी ज्ञानेंद्रियाँ हैं, जबकि हृदय आंतरिक अंग है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम संख्या चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      },
+      {
+        "text": "100",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "8, 27 और 64 पूर्ण घन संख्याएँ हैं, जबकि 100 पूर्ण वर्ग है।",
+    "solution_image": ""
+  },
+  {
+    "question": "बेमेल चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "पृथ्वी",
+        "image": ""
+      },
+      {
+        "text": "मंगल",
+        "image": ""
+      },
+      {
+        "text": "शुक्र",
+        "image": ""
+      },
+      {
+        "text": "चंद्रमा",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "पृथ्वी, मंगल और शुक्र ग्रह हैं, जबकि चंद्रमा एक उपग्रह है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "सिंगापुर",
+        "image": ""
+      },
+      {
+        "text": "भारत",
+        "image": ""
+      },
+      {
+        "text": "चीन",
+        "image": ""
+      },
+      {
+        "text": "लंदन",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "सिंगापुर, भारत और चीन देश हैं, जबकि लंदन एक शहर (राजधानी) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "अलग संख्या चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "12, 18 और 24 सम (और 6 से विभाज्य) हैं, जबकि 25 विषम है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "लाल",
+        "image": ""
+      },
+      {
+        "text": "हरा",
+        "image": ""
+      },
+      {
+        "text": "नीला",
+        "image": ""
+      },
+      {
+        "text": "चमक",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "लाल, हरा और नीला रंग हैं, जबकि चमक कोई रंग नहीं है।",
+    "solution_image": ""
+  },
+  {
+    "question": "बेमेल चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "गाय",
+        "image": ""
+      },
+      {
+        "text": "बकरी",
+        "image": ""
+      },
+      {
+        "text": "भैंस",
+        "image": ""
+      },
+      {
+        "text": "शेर",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "गाय, बकरी और भैंस शाकाहारी पालतू पशु हैं, जबकि शेर मांसाहारी जंगली पशु है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम अक्षर समूह चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "AB",
+        "image": ""
+      },
+      {
+        "text": "CD",
+        "image": ""
+      },
+      {
+        "text": "EF",
+        "image": ""
+      },
+      {
+        "text": "GI",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "AB, CD, EF लगातार अक्षर हैं, जबकि GI में एक अक्षर (H) छूटा हुआ है।",
+    "solution_image": ""
+  },
+  {
+    "question": "अलग चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "किलोग्राम",
+        "image": ""
+      },
+      {
+        "text": "ग्राम",
+        "image": ""
+      },
+      {
+        "text": "क्विंटल",
+        "image": ""
+      },
+      {
+        "text": "लीटर",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "किलोग्राम, ग्राम और क्विंटल वजन मापने की इकाइयाँ हैं, जबकि लीटर आयतन की इकाई है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "सोमवार",
+        "image": ""
+      },
+      {
+        "text": "मंगलवार",
+        "image": ""
+      },
+      {
+        "text": "बुधवार",
+        "image": ""
+      },
+      {
+        "text": "अक्टूबर",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "सोमवार, मंगलवार और बुधवार सप्ताह के दिन हैं, जबकि अक्टूबर एक महीना है।",
+    "solution_image": ""
+  },
+  {
+    "question": "बेमेल चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "पेन",
+        "image": ""
+      },
+      {
+        "text": "पेंसिल",
+        "image": ""
+      },
+      {
+        "text": "मार्कर",
+        "image": ""
+      },
+      {
+        "text": "रबर",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "पेन, पेंसिल और मार्कर लिखने के काम आते हैं, जबकि रबर मिटाने के काम आता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "क्रिकेट",
+        "image": ""
+      },
+      {
+        "text": "फुटबॉल",
+        "image": ""
+      },
+      {
+        "text": "हॉकी",
+        "image": ""
+      },
+      {
+        "text": "शतरंज",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "क्रिकेट, फुटबॉल और हॉकी आउटडोर खेल हैं, जबकि शतरंज इनडोर खेल है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम संख्या युग्म चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "2 - 4",
+        "image": ""
+      },
+      {
+        "text": "3 - 9",
+        "image": ""
+      },
+      {
+        "text": "4 - 16",
+        "image": ""
+      },
+      {
+        "text": "5 - 20",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "बाकी सभी में दूसरी संख्या पहली का वर्ग है, जबकि 5² = 25 होता है (20 नहीं)।",
+    "solution_image": ""
+  },
+  {
+    "question": "अलग विकल्प चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "ताजमहल",
+        "image": ""
+      },
+      {
+        "text": "लाल किला",
+        "image": ""
+      },
+      {
+        "text": "कुतुब मीनार",
+        "image": ""
+      },
+      {
+        "text": "गंगा नदी",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "पहले तीन ऐतिहासिक इमारतें हैं, जबकि गंगा एक प्राकृतिक नदी है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "दूध",
+        "image": ""
+      },
+      {
+        "text": "दही",
+        "image": ""
+      },
+      {
+        "text": "पनीर",
+        "image": ""
+      },
+      {
+        "text": "चाय",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "दही और पनीर दूध के उत्पाद हैं, जबकि चाय अलग पेय पदार्थ है।",
+    "solution_image": ""
+  },
+  {
+    "question": "बेमेल चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "उत्तर",
+        "image": ""
+      },
+      {
+        "text": "दक्षिण",
+        "image": ""
+      },
+      {
+        "text": "पूर्व",
+        "image": ""
+      },
+      {
+        "text": "आकाश",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "उत्तर, दक्षिण और पूर्व दिशाएँ हैं, जबकि आकाश दिशा नहीं है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "11, 13 और 17 अभाज्य संख्याएँ हैं, जबकि 21 एक भाज्य संख्या है।",
+    "solution_image": ""
+  },
+  {
+    "question": "अलग चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "सोना",
+        "image": ""
+      },
+      {
+        "text": "चाँदी",
+        "image": ""
+      },
+      {
+        "text": "प्लैटिनम",
+        "image": ""
+      },
+      {
+        "text": "प्लास्टिक",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "सोना, चाँदी और प्लैटिनम धातुएँ हैं, जबकि प्लास्टिक कृत्रिम बहुलक है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "कंप्यूटर",
+        "image": ""
+      },
+      {
+        "text": "लैपटॉप",
+        "image": ""
+      },
+      {
+        "text": "टैबलेट",
+        "image": ""
+      },
+      {
+        "text": "कुर्सी",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "पहले तीन इलेक्ट्रॉनिक उपकरण हैं, जबकि कुर्सी फर्नीचर है।",
+    "solution_image": ""
+  },
+  {
+    "question": "बेमेल चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "कबूतर",
+        "image": ""
+      },
+      {
+        "text": "तोता",
+        "image": ""
+      },
+      {
+        "text": "कौआ",
+        "image": ""
+      },
+      {
+        "text": "चमगादड़",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "कबूतर, तोता और कौआ पक्षी हैं, जबकि चमगादड़ एक स्तनधारी (Mammal) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "विषम संख्या चुनिए:",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "10, 20 और 30 संख्या 10 के गुणज हैं, जबकि 35 नहीं है।",
+    "solution_image": ""
+  }
+]

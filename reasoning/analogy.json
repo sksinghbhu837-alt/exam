@@ -1,0 +1,752 @@
+[
+  {
+    "question": "भारत : नई दिल्ली :: जापान : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "बीजिंग",
+        "image": ""
+      },
+      {
+        "text": "टोक्यो",
+        "image": ""
+      },
+      {
+        "text": "सियोल",
+        "image": ""
+      },
+      {
+        "text": "बैंकॉक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "भारत की राजधानी नई दिल्ली है, उसी प्रकार जापान की राजधानी टोक्यो है।",
+    "solution_image": ""
+  },
+  {
+    "question": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "न्यायालय",
+        "image": ""
+      },
+      {
+        "text": "विद्यालय",
+        "image": ""
+      },
+      {
+        "text": "कारखाना",
+        "image": ""
+      },
+      {
+        "text": "खेत",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "डॉक्टर अस्पताल में कार्य करता है, उसी प्रकार शिक्षक विद्यालय में कार्य करता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "किताब : लेखक :: मूर्ति : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "बढ़ई",
+        "image": ""
+      },
+      {
+        "text": "मूर्तिकार",
+        "image": ""
+      },
+      {
+        "text": "चित्रकार",
+        "image": ""
+      },
+      {
+        "text": "सोनार",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "किताब लेखक द्वारा लिखी जाती है और मूर्ति मूर्तिकार द्वारा बनाई जाती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "आँख : देखना :: कान : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "बोलना",
+        "image": ""
+      },
+      {
+        "text": "सूँघना",
+        "image": ""
+      },
+      {
+        "text": "सुनना",
+        "image": ""
+      },
+      {
+        "text": "चखना",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "आँख का कार्य देखना है, उसी प्रकार कान का कार्य सुनना है।",
+    "solution_image": ""
+  },
+  {
+    "question": "2 : 4 :: 5 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "2² = 4, उसी प्रकार 5² = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "3 : 27 :: 4 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "3³ = 27, उसी प्रकार 4³ = 64।",
+    "solution_image": ""
+  },
+  {
+    "question": "थर्मामीटर : तापमान :: बैरोमीटर : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "वर्षा",
+        "image": ""
+      },
+      {
+        "text": "वायुमंडलीय दाब",
+        "image": ""
+      },
+      {
+        "text": "आर्द्रता",
+        "image": ""
+      },
+      {
+        "text": "भूकंप",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "थर्मामीटर तापमान मापता है और बैरोमीटर वायुमंडलीय दाब मापता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "गाय : बछड़ा :: बकरी : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "पिल्ला",
+        "image": ""
+      },
+      {
+        "text": "मेमना",
+        "image": ""
+      },
+      {
+        "text": "बिलौटा",
+        "image": ""
+      },
+      {
+        "text": "शावक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "गाय के बच्चे को बछड़ा और बकरी के बच्चे को मेमना (किड) कहते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "दिन : रात :: ऊँचा : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "लंबा",
+        "image": ""
+      },
+      {
+        "text": "नीचा",
+        "image": ""
+      },
+      {
+        "text": "मोटा",
+        "image": ""
+      },
+      {
+        "text": "चौड़ा",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दिन का विलोम रात है, उसी प्रकार ऊँचा का विलोम नीचा है।",
+    "solution_image": ""
+  },
+  {
+    "question": "हवाई जहाज : कॉकपिट :: ट्रेन : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "बोगी",
+        "image": ""
+      },
+      {
+        "text": "इंजन",
+        "image": ""
+      },
+      {
+        "text": "पटरी",
+        "image": ""
+      },
+      {
+        "text": "स्टेशन",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "हवाई जहाज को कॉकपिट से और ट्रेन को इंजन से चलाया जाता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "रक्त : हृदय :: वायु : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "यकृत",
+        "image": ""
+      },
+      {
+        "text": "वृक्क",
+        "image": ""
+      },
+      {
+        "text": "फेफड़े",
+        "image": ""
+      },
+      {
+        "text": "मस्तिष्क",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "रक्त का परिसंचरण हृदय द्वारा और वायु का शुद्धिकरण/आदान-प्रदान फेफड़ों द्वारा होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "ABC : ZYX :: DEF : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "WVU",
+        "image": ""
+      },
+      {
+        "text": "UVW",
+        "image": ""
+      },
+      {
+        "text": "TSR",
+        "image": ""
+      },
+      {
+        "text": "SRQ",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर का विपरीत अक्षर लिया गया है: D-W, E-V, F-U।",
+    "solution_image": ""
+  },
+  {
+    "question": "5 : 26 :: 7 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "49",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "51",
+        "image": ""
+      },
+      {
+        "text": "52",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5² + 1 = 26, उसी प्रकार 7² + 1 = 50।",
+    "solution_image": ""
+  },
+  {
+    "question": "सोना : आभूषण :: लकड़ी : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "जंगल",
+        "image": ""
+      },
+      {
+        "text": "फर्नीचर",
+        "image": ""
+      },
+      {
+        "text": "पत्ता",
+        "image": ""
+      },
+      {
+        "text": "पेड़",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सोने से आभूषण और लकड़ी से फर्नीचर बनाया जाता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "क्रिकेट : पिच :: मुक्केबाजी : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "कोर्ट",
+        "image": ""
+      },
+      {
+        "text": "रिंग",
+        "image": ""
+      },
+      {
+        "text": "मैदान",
+        "image": ""
+      },
+      {
+        "text": "ट्रैक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्रिकेट पिच पर और मुक्केबाजी रिंग में खेली जाती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "मछली : गलफड़े (Gills) :: मनुष्य : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "हृदय",
+        "image": ""
+      },
+      {
+        "text": "फेफड़े (Lungs)",
+        "image": ""
+      },
+      {
+        "text": "आँख",
+        "image": ""
+      },
+      {
+        "text": "कान",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "मछली गलफड़ों से और मनुष्य फेफड़ों से साँस लेता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "10 : 100 :: 12 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "120",
+        "image": ""
+      },
+      {
+        "text": "132",
+        "image": ""
+      },
+      {
+        "text": "144",
+        "image": ""
+      },
+      {
+        "text": "169",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "10² = 100, उसी प्रकार 12² = 144।",
+    "solution_image": ""
+  },
+  {
+    "question": "कलम : लिखना :: चाकू : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "पढ़ना",
+        "image": ""
+      },
+      {
+        "text": "काटना",
+        "image": ""
+      },
+      {
+        "text": "खेलना",
+        "image": ""
+      },
+      {
+        "text": "दौड़ना",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कलम का प्रयोग लिखने और चाकू का प्रयोग काटने में होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "दूध : लीटर :: कपड़ा : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "किलोग्राम",
+        "image": ""
+      },
+      {
+        "text": "मीटर",
+        "image": ""
+      },
+      {
+        "text": "दर्जन",
+        "image": ""
+      },
+      {
+        "text": "ग्राम",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दूध लीटर में और कपड़ा मीटर में मापा जाता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "उत्तर प्रदेश : लखनऊ :: महाराष्ट्र : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "पुणे",
+        "image": ""
+      },
+      {
+        "text": "नागपुर",
+        "image": ""
+      },
+      {
+        "text": "मुंबई",
+        "image": ""
+      },
+      {
+        "text": "नासिक",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "उत्तर प्रदेश की राजधानी लखनऊ और महाराष्ट्र की राजधानी मुंबई है।",
+    "solution_image": ""
+  },
+  {
+    "question": "6 : 18 :: 8 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6²/2 = 36/2 = 18, उसी प्रकार 8²/2 = 64/2 = 32।",
+    "solution_image": ""
+  },
+  {
+    "question": "सूर्य : प्रकाश :: अग्नि : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "जल",
+        "image": ""
+      },
+      {
+        "text": "ऊष्मा",
+        "image": ""
+      },
+      {
+        "text": "बर्फ",
+        "image": ""
+      },
+      {
+        "text": "हवा",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सूर्य से प्रकाश और अग्नि से ऊष्मा प्राप्त होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "ACE : BDF :: GIK : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "HJL",
+        "image": ""
+      },
+      {
+        "text": "IKM",
+        "image": ""
+      },
+      {
+        "text": "FGH",
+        "image": ""
+      },
+      {
+        "text": "JLN",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1 जोड़ा गया है: G+1=H, I+1=J, K+1=L।",
+    "solution_image": ""
+  },
+  {
+    "question": "कैलेंडर : तारीख :: घड़ी : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "दिन",
+        "image": ""
+      },
+      {
+        "text": "समय",
+        "image": ""
+      },
+      {
+        "text": "महीना",
+        "image": ""
+      },
+      {
+        "text": "वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कैलेंडर तारीख और घड़ी समय बताती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "वृत्त : परिधि :: वर्ग : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "क्षेत्रफल",
+        "image": ""
+      },
+      {
+        "text": "परिमाप",
+        "image": ""
+      },
+      {
+        "text": "आयतन",
+        "image": ""
+      },
+      {
+        "text": "विकर्ण",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "वृत्त के बाहरी घेरे को परिधि और वर्ग के बाहरी घेरे को परिमाप कहते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 : 1 :: 2 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1³ = 1, उसी प्रकार 2³ = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "वकील : न्यायालय :: वैज्ञानिक : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "अस्पताल",
+        "image": ""
+      },
+      {
+        "text": "प्रयोगशाला",
+        "image": ""
+      },
+      {
+        "text": "पुस्तकालय",
+        "image": ""
+      },
+      {
+        "text": "बैंक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "वकील का कार्यस्थल न्यायालय और वैज्ञानिक का कार्यस्थल प्रयोगशाला है।",
+    "solution_image": ""
+  },
+  {
+    "question": "पंखा : हवा :: बल्ब : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "पानी",
+        "image": ""
+      },
+      {
+        "text": "प्रकाश",
+        "image": ""
+      },
+      {
+        "text": "ध्वनि",
+        "image": ""
+      },
+      {
+        "text": "ठंडक",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "पंखा हवा देता है और बल्ब प्रकाश देता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "9 : 81 :: 11 : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "110",
+        "image": ""
+      },
+      {
+        "text": "121",
+        "image": ""
+      },
+      {
+        "text": "131",
+        "image": ""
+      },
+      {
+        "text": "144",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "9² = 81, उसी प्रकार 11² = 121।",
+    "solution_image": ""
+  },
+  {
+    "question": "कमीज : वस्त्र :: सेब : ?",
+    "image": "",
+    "options": [
+      {
+        "text": "सब्जी",
+        "image": ""
+      },
+      {
+        "text": "फल",
+        "image": ""
+      },
+      {
+        "text": "अनाज",
+        "image": ""
+      },
+      {
+        "text": "मिठाई",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कमीज वस्त्र की श्रेणी में और सेब फल की श्रेणी में आता है।",
+    "solution_image": ""
+  }
+]

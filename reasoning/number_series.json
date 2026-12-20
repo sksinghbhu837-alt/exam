@@ -1,0 +1,752 @@
+[
+  {
+    "question": "श्रृंखला को पूरा करें: 2, 4, 6, 8, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक संख्या में +2 जोड़ा जा रहा है: 8 + 2 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "3, 6, 9, 12, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3 का पहाड़ा (+3): 12 + 3 = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 4, 9, 16, 25, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "49",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्राकृतिक संख्याओं के वर्ग: 1², 2², 3², 4², 5², 6² = 36।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 8, 27, 64, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "100",
+        "image": ""
+      },
+      {
+        "text": "121",
+        "image": ""
+      },
+      {
+        "text": "125",
+        "image": ""
+      },
+      {
+        "text": "216",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "घनों की श्रृंखला: 1³, 2³, 3³, 4³, 5³ = 125।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 4, 8, 16, 32, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "48",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      },
+      {
+        "text": "72",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पद पिछले का दोगुना (×2) है: 32 × 2 = 64।",
+    "solution_image": ""
+  },
+  {
+    "question": "5, 10, 20, 40, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "70",
+        "image": ""
+      },
+      {
+        "text": "80",
+        "image": ""
+      },
+      {
+        "text": "100",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "×2 हो रहा है: 40 × 2 = 80।",
+    "solution_image": ""
+  },
+  {
+    "question": "100, 90, 80, 70, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "55",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "65",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक में -10 हो रहा है: 70 - 10 = 60।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 3, 5, 7, 11, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "यह अभाज्य संख्याओं (Prime Numbers) की श्रृंखला है। 11 के बाद 13 आती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 2, 4, 7, 11, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अंतर क्रमशः +1, +2, +3, +4, +5 है: 11 + 5 = 16।",
+    "solution_image": ""
+  },
+  {
+    "question": "10, 15, 20, 25, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "28",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "+5 का क्रम है: 25 + 5 = 30।",
+    "solution_image": ""
+  },
+  {
+    "question": "3, 9, 27, 81, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "162",
+        "image": ""
+      },
+      {
+        "text": "243",
+        "image": ""
+      },
+      {
+        "text": "324",
+        "image": ""
+      },
+      {
+        "text": "216",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पद को 3 से गुणा किया जा रहा है: 81 × 3 = 243।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 1, 2, 3, 5, 8, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "फिबोनाची श्रृंखला (पिछली दो संख्याओं का योग): 5 + 8 = 13।",
+    "solution_image": ""
+  },
+  {
+    "question": "100, 50, 25, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12.5",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पद पिछली संख्या का आधा (÷2) है: 25 / 2 = 12.5।",
+    "solution_image": ""
+  },
+  {
+    "question": "0, 3, 8, 15, 24, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "34",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "n² - 1 पैटर्न: 6² - 1 = 36 - 1 = 35।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 6, 12, 20, 30, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "38",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      },
+      {
+        "text": "44",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अंतर: +4, +6, +8, +10, +12 ⇒ 30 + 12 = 42।",
+    "solution_image": ""
+  },
+  {
+    "question": "7, 14, 21, 28, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "7 का पहाड़ा: 7 × 5 = 35।",
+    "solution_image": ""
+  },
+  {
+    "question": "4, 9, 16, 25, 36, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "45",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      },
+      {
+        "text": "49",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "2², 3², 4², 5², 6², 7² = 49।",
+    "solution_image": ""
+  },
+  {
+    "question": "50, 45, 40, 35, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "-5 हो रहा है: 35 - 5 = 30।",
+    "solution_image": ""
+  },
+  {
+    "question": "11, 22, 33, 44, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "54",
+        "image": ""
+      },
+      {
+        "text": "55",
+        "image": ""
+      },
+      {
+        "text": "66",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "+11 हो रहा है: 44 + 11 = 55।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 3, 5, 7, 9, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "13",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "विषम संख्याओं की श्रृंखला: 9 + 2 = 11।",
+    "solution_image": ""
+  },
+  {
+    "question": "6, 12, 24, 48, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "72",
+        "image": ""
+      },
+      {
+        "text": "84",
+        "image": ""
+      },
+      {
+        "text": "96",
+        "image": ""
+      },
+      {
+        "text": "108",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "×2 हो रहा है: 48 × 2 = 96।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 5, 11, 23, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "45",
+        "image": ""
+      },
+      {
+        "text": "46",
+        "image": ""
+      },
+      {
+        "text": "47",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(×2 + 1) पैटर्न: 23 × 2 + 1 = 47।",
+    "solution_image": ""
+  },
+  {
+    "question": "100, 99, 97, 94, 90, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "84",
+        "image": ""
+      },
+      {
+        "text": "85",
+        "image": ""
+      },
+      {
+        "text": "86",
+        "image": ""
+      },
+      {
+        "text": "87",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अंतर: -1, -2, -3, -4, -5 ⇒ 90 - 5 = 85।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 10, 100, 1000, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "5000",
+        "image": ""
+      },
+      {
+        "text": "10000",
+        "image": ""
+      },
+      {
+        "text": "100000",
+        "image": ""
+      },
+      {
+        "text": "2000",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "×10 हो रहा है: 1000 × 10 = 10000।",
+    "solution_image": ""
+  },
+  {
+    "question": "12, 24, 36, 48, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "56",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      },
+      {
+        "text": "72",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "12 का पहाड़ा: 48 + 12 = 60।",
+    "solution_image": ""
+  },
+  {
+    "question": "81, 27, 9, 3, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक संख्या पिछली की 1/3 (÷3) है: 3 ÷ 3 = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "4, 8, 12, 16, 20, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "22",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "+4 हो रहा है: 20 + 4 = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "15, 30, 45, 60, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "70",
+        "image": ""
+      },
+      {
+        "text": "75",
+        "image": ""
+      },
+      {
+        "text": "80",
+        "image": ""
+      },
+      {
+        "text": "90",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "15 का पहाड़ा: 60 + 15 = 75।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 9, 28, 65, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "124",
+        "image": ""
+      },
+      {
+        "text": "125",
+        "image": ""
+      },
+      {
+        "text": "126",
+        "image": ""
+      },
+      {
+        "text": "127",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "n³ + 1 पैटर्न: 5³ + 1 = 125 + 1 = 126।",
+    "solution_image": ""
+  },
+  {
+    "question": "20, 19, 17, 14, 10, ?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अंतर: -1, -2, -3, -4, -5 ⇒ 10 - 5 = 5।",
+    "solution_image": ""
+  }
+]
