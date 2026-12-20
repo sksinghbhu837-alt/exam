@@ -1,0 +1,752 @@
+[
+  {
+    "question": "2³ × 2⁴ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2⁷",
+        "image": ""
+      },
+      {
+        "text": "2¹²",
+        "image": ""
+      },
+      {
+        "text": "4⁷",
+        "image": ""
+      },
+      {
+        "text": "4¹²",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "आधार समान होने पर गुणा में घातें जुड़ जाती हैं: 2^(3+4) = 2⁷।",
+    "solution_image": ""
+  },
+  {
+    "question": "3⁸ ÷ 3⁵ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3³",
+        "image": ""
+      },
+      {
+        "text": "3¹³",
+        "image": ""
+      },
+      {
+        "text": "3⁴⁰",
+        "image": ""
+      },
+      {
+        "text": "1³",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "आधार समान होने पर भाग में घातें घट जाती हैं: 3^(8-5) = 3³ = 27।",
+    "solution_image": ""
+  },
+  {
+    "question": "(5²)³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5⁵",
+        "image": ""
+      },
+      {
+        "text": "5⁶",
+        "image": ""
+      },
+      {
+        "text": "5⁸",
+        "image": ""
+      },
+      {
+        "text": "25³",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "घात के ऊपर घात होने पर उनका गुणा हो जाता है: 5^(2×3) = 5⁶।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी भी अशून्य संख्या (जैसे 999) की घात 0 का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "999",
+        "image": ""
+      },
+      {
+        "text": "अपरिभाषित",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "नियम: a⁰ = 1 (जहाँ a ≠ 0)।",
+    "solution_image": ""
+  },
+  {
+    "question": "(16)^(3/4) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "16 = 2⁴। (2⁴)^(3/4) = 2³ = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "(27)^(2/3) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "27 = 3³। (3³)^(2/3) = 3² = 9।",
+    "solution_image": ""
+  },
+  {
+    "question": "2⁻³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "-6",
+        "image": ""
+      },
+      {
+        "text": "-8",
+        "image": ""
+      },
+      {
+        "text": "1/8",
+        "image": ""
+      },
+      {
+        "text": "1/6",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "a⁻ⁿ = 1/aⁿ ⇒ 2⁻³ = 1/2³ = 1/8।",
+    "solution_image": ""
+  },
+  {
+    "question": "(81)^(1/4) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "81",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "81 = 3⁴ ⇒ (3⁴)^(1/4) = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "√8 + √18 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "√26",
+        "image": ""
+      },
+      {
+        "text": "5√2",
+        "image": ""
+      },
+      {
+        "text": "6√2",
+        "image": ""
+      },
+      {
+        "text": "4√2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√8 = 2√2, √18 = 3√2। योग = 2√2 + 3√2 = 5√2।",
+    "solution_image": ""
+  },
+  {
+    "question": "√75 - √27 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "√48",
+        "image": ""
+      },
+      {
+        "text": "2√3",
+        "image": ""
+      },
+      {
+        "text": "3√3",
+        "image": ""
+      },
+      {
+        "text": "4√3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5√3 - 3√3 = 2√3।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2ˣ = 32, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "32 = 2⁵ ⇒ x = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 3^(x-1) = 9, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "9 = 3² ⇒ x - 1 = 2 ⇒ x = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "√3 × √12 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√(3 × 12) = √36 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "√20 ÷ √5 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "√15",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "√(20/5) = √4 = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "(1/2)⁻² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "-4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(1/2)⁻² = 2² = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "100⁰ + 50⁰ + 25⁰ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "175",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1 + 1 + 1 = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "(√5 + √3)(√5 - √3) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(a+b)(a-b) = a² - b² = 5 - 3 = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 5ˣ = 125, तो 5^(x-1) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "125",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "5ˣ = 5³ ⇒ x = 3। अतः 5^(3-1) = 5² = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "(64)^(1/2) - (64)^(1/3) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "8 - 4 = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "√2 और ∛3 में कौन सी संख्या बड़ी है?",
+    "image": "",
+    "options": [
+      {
+        "text": "√2",
+        "image": ""
+      },
+      {
+        "text": "∛3",
+        "image": ""
+      },
+      {
+        "text": "दोनों बराबर हैं",
+        "image": ""
+      },
+      {
+        "text": "ज्ञात नहीं किया जा सकता",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "घात समान करने पर: (2³)^(1/6) = 8^(1/6) और (3²)^(1/6) = 9^(1/6)। अतः ∛3 बड़ी है।",
+    "solution_image": ""
+  },
+  {
+    "question": "1/√2 का परिमेयकरण करने पर क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "√2",
+        "image": ""
+      },
+      {
+        "text": "√2/2",
+        "image": ""
+      },
+      {
+        "text": "2√2",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अंश व हर में √2 का गुणा करने पर √2/2 प्राप्त होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "2⁴ + 2⁴ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2⁸",
+        "image": ""
+      },
+      {
+        "text": "2⁵",
+        "image": ""
+      },
+      {
+        "text": "4⁴",
+        "image": ""
+      },
+      {
+        "text": "2¹⁶",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2⁴(1 + 1) = 2⁴ × 2¹ = 2⁵ = 32।",
+    "solution_image": ""
+  },
+  {
+    "question": "(32)^(-2/5) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "-4",
+        "image": ""
+      },
+      {
+        "text": "1/8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(2⁵)^(-2/5) = 2⁻² = 1/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि √3 = 1.732, तो √12 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2.464",
+        "image": ""
+      },
+      {
+        "text": "3.464",
+        "image": ""
+      },
+      {
+        "text": "4.464",
+        "image": ""
+      },
+      {
+        "text": "5.196",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√12 = 2√3 = 2 × 1.732 = 3.464।",
+    "solution_image": ""
+  },
+  {
+    "question": "((2³)² ÷ 2⁴) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2⁶ ÷ 2⁴ = 2² = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "7^(1/2) × 7^(3/2) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "49",
+        "image": ""
+      },
+      {
+        "text": "343",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "7^(1/2 + 3/2) = 7² = 49।",
+    "solution_image": ""
+  },
+  {
+    "question": "(0.04)^(3/2) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.08",
+        "image": ""
+      },
+      {
+        "text": "0.008",
+        "image": ""
+      },
+      {
+        "text": "0.8",
+        "image": ""
+      },
+      {
+        "text": "0.0008",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "0.04 = (0.2)² ⇒ ((0.2)²)^(3/2) = (0.2)³ = 0.008।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a = 2 और b = 3, तो aᵇ + bᵃ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "19",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "2³ + 3² = 8 + 9 = 17।",
+    "solution_image": ""
+  },
+  {
+    "question": "(256)^(0.16) × (256)^(0.09) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(256)^(0.25) = (256)^(1/4) = (4⁴)^(1/4) = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "√5 × √5 × √5 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "5√5",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "√15",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(√5 × √5) × √5 = 5√5।",
+    "solution_image": ""
+  }
+]

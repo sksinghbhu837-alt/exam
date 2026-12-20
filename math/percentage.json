@@ -1,0 +1,752 @@
+[
+  {
+    "question": "25% को साधारण भिन्न में बदलने पर क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "1/5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "25/100 = 1/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "3/5 को प्रतिशत के रूप में लिखने पर क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "40%",
+        "image": ""
+      },
+      {
+        "text": "50%",
+        "image": ""
+      },
+      {
+        "text": "60%",
+        "image": ""
+      },
+      {
+        "text": "75%",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(3/5) × 100 = 60%।",
+    "solution_image": ""
+  },
+  {
+    "question": "400 का 30% कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "100",
+        "image": ""
+      },
+      {
+        "text": "120",
+        "image": ""
+      },
+      {
+        "text": "140",
+        "image": ""
+      },
+      {
+        "text": "150",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "400 × 30/100 = 120।",
+    "solution_image": ""
+  },
+  {
+    "question": "20, 80 का कितना प्रतिशत है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "40%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(20/80) × 100 = 25%।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी संख्या का 20% = 40 है, तो वह संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "160",
+        "image": ""
+      },
+      {
+        "text": "180",
+        "image": ""
+      },
+      {
+        "text": "200",
+        "image": ""
+      },
+      {
+        "text": "250",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "संख्या = (40 × 100) / 20 = 200।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A की आय B से 25% अधिक है, तो B की आय A से कितने प्रतिशत कम है?",
+    "image": "",
+    "options": [
+      {
+        "text": "15%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कमी % = [25 / (100+25)] × 100 = (25/125) × 100 = 20%।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि चीनी के मूल्य में 20% की वृद्धि हो जाए, तो खर्च समान रखने के लिए खपत में कितने प्रतिशत कमी करनी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "16⅔%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "15%",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "कमी % = [20 / 120] × 100 = 16⅔%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वस्तु के मूल्य में पहले 10% की वृद्धि और फिर 10% की कमी की जाती है। कुल परिवर्तन क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "कोई परिवर्तन नहीं",
+        "image": ""
+      },
+      {
+        "text": "1% वृद्धि",
+        "image": ""
+      },
+      {
+        "text": "1% कमी",
+        "image": ""
+      },
+      {
+        "text": "2% कमी",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "समान % वृद्धि व कमी में सदैव (x²/100)% कमी होती है = 100/100 = 1% कमी।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी गांव की जनसंख्या 1000 है। यदि यह प्रतिवर्ष 10% की दर से बढ़ती है, तो 2 वर्ष बाद जनसंख्या कितनी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1200",
+        "image": ""
+      },
+      {
+        "text": "1210",
+        "image": ""
+      },
+      {
+        "text": "1220",
+        "image": ""
+      },
+      {
+        "text": "1300",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1000 × (110/100) × (110/100) = 1210।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक परीक्षा में उत्तीर्ण होने के लिए 40% अंक चाहिए। एक छात्र को 180 अंक मिले और वह 20 अंकों से फेल हो गया। कुल पूर्णांक कितने थे?",
+    "image": "",
+    "options": [
+      {
+        "text": "400",
+        "image": ""
+      },
+      {
+        "text": "450",
+        "image": ""
+      },
+      {
+        "text": "500",
+        "image": ""
+      },
+      {
+        "text": "600",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "40% = 180 + 20 = 200 ⇒ 100% = 500।",
+    "solution_image": ""
+  },
+  {
+    "question": "250 का 40% कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "80",
+        "image": ""
+      },
+      {
+        "text": "90",
+        "image": ""
+      },
+      {
+        "text": "100",
+        "image": ""
+      },
+      {
+        "text": "120",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "250 × 40/100 = 100।",
+    "solution_image": ""
+  },
+  {
+    "question": "0.05 को प्रतिशत में बदलने पर क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.5%",
+        "image": ""
+      },
+      {
+        "text": "5%",
+        "image": ""
+      },
+      {
+        "text": "50%",
+        "image": ""
+      },
+      {
+        "text": "0.05%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "0.05 × 100 = 5%।",
+    "solution_image": ""
+  },
+  {
+    "question": "120 का कितने प्रतिशत 30 है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "35%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(30/120) × 100 = 25%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक व्यक्ति अपनी आय का 70% खर्च करता है। यदि उसकी आय ₹10,000 है, तो उसकी बचत कितनी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹2,000",
+        "image": ""
+      },
+      {
+        "text": "₹3,000",
+        "image": ""
+      },
+      {
+        "text": "₹4,000",
+        "image": ""
+      },
+      {
+        "text": "₹7,000",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बचत = 30% of 10,000 = ₹3,000।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A की आय B से 20% कम है, तो B की आय A से कितने प्रतिशत अधिक है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "16⅔%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "वृद्धि % = [20 / (100-20)] × 100 = (20/80) × 100 = 25%।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो लगातार छूटें 20% और 10% किस एकल छूट के बराबर हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "28%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "32%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 + 10 - (20×10)/100 = 30 - 2 = 28%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कक्षा में 60 छात्र हैं। यदि 40% लड़कियां हैं, तो लड़कों की संख्या कितनी है?",
+    "image": "",
+    "options": [
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "लड़के = 60% of 60 = 36।",
+    "solution_image": ""
+  },
+  {
+    "question": "1/8 कितने प्रतिशत के बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "10%",
+        "image": ""
+      },
+      {
+        "text": "12.5%",
+        "image": ""
+      },
+      {
+        "text": "15%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(1/8) × 100 = 12.5%।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी संख्या का 15% = 45 है, तो उस संख्या का 10% क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1% = 3 ⇒ 10% = 30।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 घंटा, 1 दिन का लगभग कितने प्रतिशत होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "4.16%",
+        "image": ""
+      },
+      {
+        "text": "5.25%",
+        "image": ""
+      },
+      {
+        "text": "6%",
+        "image": ""
+      },
+      {
+        "text": "10%",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(1/24) × 100 ≈ 4.16%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक चुनाव में दो उम्मीदवार थे। विजेता को 60% मत मिले और वह 200 मतों से जीता। कुल कितने मत पड़े?",
+    "image": "",
+    "options": [
+      {
+        "text": "800",
+        "image": ""
+      },
+      {
+        "text": "1000",
+        "image": ""
+      },
+      {
+        "text": "1200",
+        "image": ""
+      },
+      {
+        "text": "1500",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अंतर = 60% - 40% = 20% = 200 ⇒ 100% = 1000।",
+    "solution_image": ""
+  },
+  {
+    "question": "500 ग्राम, 2 किलोग्राम का कितने प्रतिशत है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "50%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(500/2000) × 100 = 25%।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी संख्या में 20% की वृद्धि करने पर वह 240 हो जाती है। मूल संख्या क्या थी?",
+    "image": "",
+    "options": [
+      {
+        "text": "180",
+        "image": ""
+      },
+      {
+        "text": "200",
+        "image": ""
+      },
+      {
+        "text": "210",
+        "image": ""
+      },
+      {
+        "text": "220",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "120% = 240 ⇒ 100% = 200।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक संख्या में 25% घटाने पर वह 150 रह जाती है। मूल संख्या ज्ञात करें:",
+    "image": "",
+    "options": [
+      {
+        "text": "180",
+        "image": ""
+      },
+      {
+        "text": "200",
+        "image": ""
+      },
+      {
+        "text": "225",
+        "image": ""
+      },
+      {
+        "text": "250",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "75% = 150 ⇒ 100% = 200।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि आयत की लंबाई 20% बढ़ा दी जाए और चौड़ाई 10% बढ़ा दी जाए, तो क्षेत्रफल में कितने प्रतिशत वृद्धि होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "30%",
+        "image": ""
+      },
+      {
+        "text": "32%",
+        "image": ""
+      },
+      {
+        "text": "35%",
+        "image": ""
+      },
+      {
+        "text": "28%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 + 10 + (20×10)/100 = 32%।",
+    "solution_image": ""
+  },
+  {
+    "question": "200 का 50% का 20% कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "200 × 0.5 × 0.2 = 20।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x का 80% = y का 50%, तो x : y क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 : 8",
+        "image": ""
+      },
+      {
+        "text": "8 : 5",
+        "image": ""
+      },
+      {
+        "text": "4 : 5",
+        "image": ""
+      },
+      {
+        "text": "5 : 4",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "8x = 5y ⇒ x/y = 5/8।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक टीवी का मूल्य ₹20,000 है। यदि इसमें 10% की वार्षिक कमी हो, तो 1 वर्ष बाद इसका मूल्य क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹17,000",
+        "image": ""
+      },
+      {
+        "text": "₹18,000",
+        "image": ""
+      },
+      {
+        "text": "₹19,000",
+        "image": ""
+      },
+      {
+        "text": "₹16,000",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20,000 - 2,000 = ₹18,000।",
+    "solution_image": ""
+  },
+  {
+    "question": "75% को अनुपात के रूप में लिखें:",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 4",
+        "image": ""
+      },
+      {
+        "text": "4 : 5",
+        "image": ""
+      },
+      {
+        "text": "3 : 5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "75/100 = 3/4 = 3 : 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक छात्र को 500 में से 350 अंक मिले। उसका प्रतिशत कितना है?",
+    "image": "",
+    "options": [
+      {
+        "text": "65%",
+        "image": ""
+      },
+      {
+        "text": "70%",
+        "image": ""
+      },
+      {
+        "text": "75%",
+        "image": ""
+      },
+      {
+        "text": "80%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(350/500) × 100 = 70%।",
+    "solution_image": ""
+  }
+]
