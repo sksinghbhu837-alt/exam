@@ -1,0 +1,752 @@
+[
+  {
+    "question": "एक वर्ग (Square) को दोनों विकर्णों (Diagonals) से काटने पर कुल कितने त्रिभुज (Triangles) बनते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "ट्रिक: भागों की संख्या × 2 = 4 × 2 = 8 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज के शीर्ष से आधार पर 1 लंबवत रेखा खींचने पर कुल कितने त्रिभुज बनते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1 + 2 = 3 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज के शीर्ष से आधार पर 2 रेखाएँ खींचने पर (कुल 3 भाग बनने पर) कितने त्रिभुज होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1 + 2 + 3 = 6 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज के शीर्ष से आधार पर 3 रेखाएँ खींचने पर (4 भाग) कुल कितने त्रिभुज बनते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1 + 2 + 3 + 4 = 10 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 2×2 ग्रिड (2 पंक्तियाँ और 2 स्तंभ) में कुल कितने वर्ग (Squares) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1² + 2² = 1 + 4 = 5 वर्ग।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 3×3 ग्रिड में कुल कितने वर्ग (Squares) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1² + 2² + 3² = 1 + 4 + 9 = 14 वर्ग।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 4×4 ग्रिड में कुल कितने वर्ग (Squares) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30 वर्ग।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक शतरंज बोर्ड (8×8 ग्रिड) में कुल कितने वर्ग (Squares) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "64",
+        "image": ""
+      },
+      {
+        "text": "128",
+        "image": ""
+      },
+      {
+        "text": "204",
+        "image": ""
+      },
+      {
+        "text": "256",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1² + 2² + ... + 8² = [8×9×17]/6 = 204 वर्ग।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 2×2 ग्रिड में कुल कितने आयत (Rectangles) होते हैं (वर्गों सहित)?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "(1 + 2) × (1 + 2) = 3 × 3 = 9 आयत।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 3×3 ग्रिड में कुल कितने आयत (Rectangles) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(1 + 2 + 3) × (1 + 2 + 3) = 6 × 6 = 36 आयत।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज के अंदर एक उल्टा त्रिभुज (तीनों भुजाओं के मध्य बिंदुओं को जोड़कर) बनाने पर कुल कितने त्रिभुज होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4 छोटे + 1 बड़ा = 5 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन (Cube) में कुल कितने फलक (वर्गाकार) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 वर्गाकार फलक।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पंचभुज (Pentagon) में शीर्षों को मिलाकर कुल कितने विकर्ण खींचे जा सकते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "n(n-3)/2 = 5(2)/2 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक चतुर्भुज में कुल कितने विकर्ण होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4(1)/2 = 2 विकर्ण।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक षट्भुज (Hexagon) में कुल कितने विकर्ण होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "6(3)/2 = 9 विकर्ण।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक स्टार (5 कोनों वाला तारा जो 5 रेखाओं से बनता है) में कुल कितने त्रिभुज होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "5 बाहरी छोटे त्रिभुज + 5 आंतरिक बड़े त्रिभुज = 10 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक स्टार (दो समबाहु त्रिभुजों से बना 6 कोनों वाला तारा) में कुल कितने त्रिभुज होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 छोटे + 2 बड़े = 8 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक सीधी रेखा पर यदि 4 बिंदु स्थित हैं, तो कुल कितने रेखाखंड (Line Segments) बन सकते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "n(n-1)/2 = 4(3)/2 = 6 रेखाखंड।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज में कुल कितने कोण और कितनी भुजाएँ होती हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 कोण, 3 भुजाएँ",
+        "image": ""
+      },
+      {
+        "text": "4 कोण, 4 भुजाएँ",
+        "image": ""
+      },
+      {
+        "text": "3 कोण, 4 भुजाएँ",
+        "image": ""
+      },
+      {
+        "text": "2 कोण, 3 भुजाएँ",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "त्रिभुज की मूल परिभाषा।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग के दोनों विकर्ण और एक ऊर्ध्वाधर + एक क्षैतिज मध्य रेखा खींचने पर (कुल 8 भाग) कितने त्रिभुज बनते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8 × 2 = 16 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी वर्ग में यदि 6 छोटे भाग केंद्र से निकल रहे हों, तो कुल त्रिभुज कितने होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "6 × 2 = 12 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो वर्ग आपस में एक भुजा साझा करके जुड़े हों और दोनों के विकर्ण खींचे हों, तो कुल कितने त्रिभुज होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8 + 8 + 2 (संधि पर बनने वाले बड़े त्रिभुज) = 18 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन को बनाने के लिए न्यूनतम कितनी सीधी रेखाओं की आवश्यकता होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "घन में 12 किनारे होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समचतुर्भुज (Rhombus) को उसके दोनों विकर्णों से काटने पर कितने त्रिभुज बनते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "4 छोटे + 4 बड़े = 8 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "3×3 ग्रिड में केवल उन आयतों की संख्या कितनी होगी जो वर्ग नहीं हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "22",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुल आयत (36) - कुल वर्ग (14) = 22।",
+    "solution_image": ""
+  },
+  {
+    "question": "2×2 ग्रिड में केवल उन आयतों की संख्या क्या है जो वर्ग नहीं हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुल आयत (9) - कुल वर्ग (5) = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 से 5 तक आधार भागों वाले त्रिभुज (1+2+3+4+5) में कुल कितने त्रिभुज होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1+2+3+4+5 = 15 त्रिभुज।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समतल में 3 असंरेखीय बिंदुओं को मिलाकर कितने त्रिभुज बनाए जा सकते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "केवल 1 त्रिभुज बनता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक अष्टभुज (Octagon) में कुल कितनी भुजाएँ होती हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अष्टभुज में 8 भुजाएँ होती हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "आकृति गणना (Counting Figures) में वर्ग और आयत गिनते समय सदैव याद रखें:",
+    "image": "",
+    "options": [
+      {
+        "text": "हर आयत एक वर्ग होता है",
+        "image": ""
+      },
+      {
+        "text": "हर वर्ग एक आयत होता है",
+        "image": ""
+      },
+      {
+        "text": "दोनों अलग हैं",
+        "image": ""
+      },
+      {
+        "text": "कोई नहीं",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "गणित में प्रत्येक वर्ग को आयत की श्रेणी में गिना जाता है।",
+    "solution_image": ""
+  }
+]
