@@ -1,0 +1,752 @@
+[
+  {
+    "question": "एक मानक पासे (Standard Dice) में विपरीत फलकों का योग सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "मानक पासे में 1-6, 2-5 और 3-4 एक-दूसरे के विपरीत होते हैं (योग = 7)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक मानक पासे में यदि ऊपर '2' है, तो नीचे (विपरीत फलक पर) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "7 - 2 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक मानक पासे में '1' के विपरीत कौन सा अंक होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "7 - 1 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक मानक पासे में '3' के विपरीत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "7 - 3 = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन (Cube) में कुल कितने फलक (Faces) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "घन में 6 वर्गाकार फलक होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन में कुल कितने किनारे (Edges) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "घन में 12 किनारे होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन में कुल कितने कोने/शीर्ष (Vertices/Corners) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "घन में 8 कोने होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को काटकर 64 छोटे समान घन बनाए गए हैं। प्रत्येक भुजा को कितने भागों में काटा गया?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "n³ = 64 ⇒ n = ∛64 = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "उपरोक्त 64 छोटे घनों में से ऐसे कितने घन होंगे जिनकी 3 सतहें रंगी होंगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "किसी भी रंगे हुए घन के केवल 8 कोने वाले घनों की 3 सतहें रंगी होती हैं (सदैव 8)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 27 छोटे घनों में काटा गया। इसके केंद्र में स्थित ऐसे कितने घन होंगे जिनकी कोई भी सतह नहीं रंगी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सूत्र: (n-2)³ = (3-2)³ = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 64 छोटे घनों में काटा गया (n=4)। कितने घनों की कोई भी सतह नहीं रंगी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(4-2)³ = 2³ = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 64 छोटे घनों में काटा गया (n=4)। केवल 1 सतह रंगे घनों की संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "6(n-2)² = 6 × 2² = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 64 छोटे घनों में काटा गया (n=4)। केवल 2 सतह रंगे घनों की संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "12(n-2) = 12 × 2 = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक सामान्य पासे में यदि दो स्थितियों में एक अंक उभयनिष्ठ (Common) हो, तो विपरीत अंक कैसे निकालते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "घड़ी की दिशा (Clockwise) में घुमाकर",
+        "image": ""
+      },
+      {
+        "text": "जोड़कर",
+        "image": ""
+      },
+      {
+        "text": "घटाकर",
+        "image": ""
+      },
+      {
+        "text": "गुणा करके",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "उभयनिष्ठ अंक से दोनों पासों को दक्षिणावर्त लिखने पर विपरीत अंक मिलते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "पासे में एक फलक के कितने पड़ोसी (Adjacent) फलक होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "कुल 6 फलक: 1 स्वयं, 1 विपरीत और 4 पड़ोसी फलक।",
+    "solution_image": ""
+  },
+  {
+    "question": "क्या एक मानक पासे में 2 और 5 एक साथ (पड़ोसी फलकों पर) दिखाई दे सकते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "हाँ",
+        "image": ""
+      },
+      {
+        "text": "नहीं",
+        "image": ""
+      },
+      {
+        "text": "कभी-कभी",
+        "image": ""
+      },
+      {
+        "text": "अनिश्चित",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "विपरीत फलक (2 और 5) कभी भी एक साथ नहीं दिख सकते।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 125 छोटे घनों में काटा गया है। n का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "n³ = 125 ⇒ n = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बड़े घन को 125 छोटे घनों में काटने के लिए कुल कितनी बार चाकू चलाना (Cuts) पड़ेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 बार",
+        "image": ""
+      },
+      {
+        "text": "10 बार",
+        "image": ""
+      },
+      {
+        "text": "12 बार",
+        "image": ""
+      },
+      {
+        "text": "15 बार",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "3 × (n - 1) = 3 × (5 - 1) = 12 बार।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक घन की सभी भुजाओं को बराबर भागों में काटकर 8 छोटे घन बनाने के लिए कुल कितने कट लगाने होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "n = 2 ⇒ 3 × (2 - 1) = 3 कट।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी रंगे हुए बड़े घन को 27 छोटे घनों में काटा जाए, तो केवल 2 सतह रंगे घनों की संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "12(n-2) = 12(3-2) = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी रंगे हुए बड़े घन को 27 छोटे घनों में काटा जाए, तो केवल 1 सतह रंगे घनों की संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6(n-2)² = 6(1)² = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "तीन सतह रंगे हुए घन सदैव कहाँ स्थित होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "केंद्र में",
+        "image": ""
+      },
+      {
+        "text": "किनारों पर",
+        "image": ""
+      },
+      {
+        "text": "कोनों पर",
+        "image": ""
+      },
+      {
+        "text": "फलकों के बीच",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "कोनों पर स्थित 8 घनों की तीन सतहें बाहर होती हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो सतह रंगे हुए घन कहाँ स्थित होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "कोनों पर",
+        "image": ""
+      },
+      {
+        "text": "किनारों (Edges) पर",
+        "image": ""
+      },
+      {
+        "text": "मध्य में",
+        "image": ""
+      },
+      {
+        "text": "केंद्र में",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दो सतह रंगे घन किनारों पर पाए जाते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक सतह रंगे हुए घन कहाँ स्थित होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "कोनों पर",
+        "image": ""
+      },
+      {
+        "text": "किनारों पर",
+        "image": ""
+      },
+      {
+        "text": "फलकों (Faces) के मध्य में",
+        "image": ""
+      },
+      {
+        "text": "केंद्र में",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "एक सतह रंगे घन प्रत्येक फलक के बीच में होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "बिना रंगे हुए घन कहाँ स्थित होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "घन के बिल्कुल भीतर (Core)",
+        "image": ""
+      },
+      {
+        "text": "कोनों पर",
+        "image": ""
+      },
+      {
+        "text": "किनारों पर",
+        "image": ""
+      },
+      {
+        "text": "ऊपरी सतह पर",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "रंगहीन घन पूरी तरह से अंदर छिपे होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि एक पासे की 3 सतहें दिख रही हैं, तो कितनी सतहें छिपी हुई हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 - 3 = 3 सतहें।",
+    "solution_image": ""
+  },
+  {
+    "question": "खुले पासे (Open Dice) में एक सीधी रेखा में स्थित प्रत्येक एकांतर (Alternate) फलक कैसा होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "पड़ोसी",
+        "image": ""
+      },
+      {
+        "text": "विपरीत",
+        "image": ""
+      },
+      {
+        "text": "समान",
+        "image": ""
+      },
+      {
+        "text": "कोई नहीं",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "खुले पासे में एक फलक छोड़कर अगला फलक उसका विपरीत होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 3×3×3 घन में कुल कितने छोटे घन होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "3 × 3 × 3 = 27।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक 4×4×4 घन में कुल कितने छोटे घन होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "4 × 4 × 4 = 64।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी पासे में 1, 2, 3 पड़ोसी सतहों पर हैं, तो यह किस प्रकार का पासा हो सकता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "मानक पासा",
+        "image": ""
+      },
+      {
+        "text": "केवल सामान्य",
+        "image": ""
+      },
+      {
+        "text": "दोनों नहीं",
+        "image": ""
+      },
+      {
+        "text": "त्रिकोणीय",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "इनमें से किसी भी दो का योग 7 नहीं है, इसलिए यह मानक पासा हो सकता है।",
+    "solution_image": ""
+  }
+]

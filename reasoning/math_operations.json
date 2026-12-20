@@ -1,0 +1,752 @@
+[
+  {
+    "question": "यदि '+' का अर्थ '×' और '×' का अर्थ '+' हो, तो 5 + 3 × 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "19",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "5 × 3 + 2 = 15 + 2 = 17।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '+' का अर्थ '-' और '-' का अर्थ '+' हो, तो 10 + 4 - 2 का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10 - 4 + 2 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '×' का अर्थ '÷' और '÷' का अर्थ '×' हो, तो 12 × 3 ÷ 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "12 ÷ 3 × 2 = 4 × 2 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A = +, B = -, तो 15 A 5 B 3 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "19",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "15 + 5 - 3 = 17।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि P = ×, Q = ÷, तो 20 Q 4 P 3 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 ÷ 4 × 3 = 5 × 3 = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "गणितीय संक्रियाओं को हल करने का सही नियम कौन सा है?",
+    "image": "",
+    "options": [
+      {
+        "text": "BODMAS",
+        "image": ""
+      },
+      {
+        "text": "DMASOB",
+        "image": ""
+      },
+      {
+        "text": "SAMDOB",
+        "image": ""
+      },
+      {
+        "text": "कोई भी क्रम",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "BODMAS (Bracket, Of, Division, Multiplication, Addition, Subtraction)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '+' का अर्थ '÷' हो, तो 24 + 6 × 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "24 ÷ 6 × 2 = 4 × 2 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '-' का अर्थ '×' हो, तो 6 - 4 + 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 × 4 + 2 = 24 + 2 = 26।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 5 * 3 = 16 और 4 * 2 = 10 हो, तो 6 * 4 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "a * b = a×b + 1 ⇒ 6×4 + 1 = 25 (नोट: 4×2+2=10, अतः a×b+2 = 26)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2 # 3 = 10 और 4 # 5 = 36 हो, तो 3 # 4 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(a+b)×a? (2+3)×2=10, (4+5)×4=36 ⇒ (3+4)×3 = 21।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A=+, B=-, C=×, D=÷ हो, तो 10 C 2 A 8 D 4 B 5 का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "19",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10×2 + 8÷4 - 5 = 20 + 2 - 5 = 17।",
+    "solution_image": ""
+  },
+  {
+    "question": "समीकरण 12 ? 3 ? 2 = 6 को संतुलित करने के लिए सही चिह्न कौन से हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "÷, +",
+        "image": ""
+      },
+      {
+        "text": "×, -",
+        "image": ""
+      },
+      {
+        "text": "+, -",
+        "image": ""
+      },
+      {
+        "text": "-, ÷",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "12 ÷ 3 + 2 = 4 + 2 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '÷' को '-' मान लें, तो 15 ÷ 5 + 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "15 - 5 + 2 = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '+' और '÷' को आपस में बदल दिया जाए, तो 8 ÷ 4 + 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8 + 4 ÷ 2 = 8 + 2 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '×' और '-' को बदल दिया जाए, तो 10 × 4 - 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "10 - 4 × 2 = 10 - 8 = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 3 + 4 = 25 और 6 + 8 = 100 हो, तो 5 + 12 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "144",
+        "image": ""
+      },
+      {
+        "text": "169",
+        "image": ""
+      },
+      {
+        "text": "196",
+        "image": ""
+      },
+      {
+        "text": "125",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "a² + b²: 5² + 12² = 25 + 144 = 169।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 1 + 1 = 4, 2 + 2 = 16 हो, तो 3 + 3 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(a + b)²: (3 + 3)² = 6² = 36।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '>' का अर्थ '+' और '<' का अर्थ '-' हो, तो 10 > 5 < 3 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "10 + 5 - 3 = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '$' का अर्थ '÷' हो, तो 100 $ 20 $ 5 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "100 ÷ 20 = 5, फिर 5 ÷ 5 = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि '@' का अर्थ '×' हो, तो 7 @ 3 @ 2 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "7 × 3 × 2 = 42।",
+    "solution_image": ""
+  },
+  {
+    "question": "समीकरण 8 _ 2 _ 4 = 8 को संतुलित करें:",
+    "image": "",
+    "options": [
+      {
+        "text": "÷, +",
+        "image": ""
+      },
+      {
+        "text": "×, -",
+        "image": ""
+      },
+      {
+        "text": "+, -",
+        "image": ""
+      },
+      {
+        "text": "कोई नहीं",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "8 ÷ 2 + 4 = 4 + 4 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'लाभ' = +, 'हानि' = -, तो 50 लाभ 20 हानि 10 कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "70",
+        "image": ""
+      },
+      {
+        "text": "80",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "50 + 20 - 10 = 60।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 4 × 5 = 25 और 3 × 6 = 21 हो, तो 2 × 7 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "a×b + (b-a)? 4×5+5=25, 3×6+3=21 ⇒ 2×7+2 = 16।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 8 + 8 = 16 का अर्थ '×' हो, तो वास्तविक मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      },
+      {
+        "text": "128",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8 × 8 = 64।",
+    "solution_image": ""
+  },
+  {
+    "question": "BODMAS में 'B' का अर्थ क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "Base",
+        "image": ""
+      },
+      {
+        "text": "Bracket (कोष्ठक)",
+        "image": ""
+      },
+      {
+        "text": "Binary",
+        "image": ""
+      },
+      {
+        "text": "Both",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "B = Bracket, O = Of, D = Division...",
+    "solution_image": ""
+  },
+  {
+    "question": "BODMAS में 'D' का अर्थ क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "Decimal",
+        "image": ""
+      },
+      {
+        "text": "Division (भाग)",
+        "image": ""
+      },
+      {
+        "text": "Difference",
+        "image": ""
+      },
+      {
+        "text": "Double",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "D = Division।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2 × 3 = 12 और 3 × 4 = 24 हो, तो 4 × 5 क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "45",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "2 × (a × b) = 2 × (4 × 5) = 40।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A = 10, B = 20, C = 5 हो, तो (A + B) ÷ C का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(10 + 20) ÷ 5 = 30 ÷ 5 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 15 - 3 = 5 हो (जहाँ '-' का अर्थ '÷' है), तो 20 - 4 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 ÷ 4 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "समीकरण 5 + 5 × 5 - 5 ÷ 5 का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "29",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "31",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5 + 25 - 1 = 29।",
+    "solution_image": ""
+  }
+]
