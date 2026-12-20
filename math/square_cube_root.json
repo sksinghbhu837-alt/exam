@@ -1,0 +1,752 @@
+[
+  {
+    "question": "√625 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "45",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "25 × 25 = 625।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛729 (729 का घनमूल) कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "9 × 9 × 9 = 729।",
+    "solution_image": ""
+  },
+  {
+    "question": "√0.0009 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.3",
+        "image": ""
+      },
+      {
+        "text": "0.03",
+        "image": ""
+      },
+      {
+        "text": "0.003",
+        "image": ""
+      },
+      {
+        "text": "0.09",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4 दशमलव स्थान के वर्गमूल में 2 दशमलव स्थान होते हैं ⇒ 0.03।",
+    "solution_image": ""
+  },
+  {
+    "question": "√1296 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "34",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "38",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "36 × 36 = 1296।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛1331 का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "13",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "11³ = 1331।",
+    "solution_image": ""
+  },
+  {
+    "question": "√(169/289) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13/17",
+        "image": ""
+      },
+      {
+        "text": "11/17",
+        "image": ""
+      },
+      {
+        "text": "13/19",
+        "image": ""
+      },
+      {
+        "text": "12/17",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "√169 = 13, √289 = 17।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛0.008 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.2",
+        "image": ""
+      },
+      {
+        "text": "0.02",
+        "image": ""
+      },
+      {
+        "text": "0.4",
+        "image": ""
+      },
+      {
+        "text": "0.8",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "0.2 × 0.2 × 0.2 = 0.008।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि √(1 + x/144) = 13/12, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "वर्ग करने पर 1 + x/144 = 169/144 ⇒ x = 169 - 144 = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "√2500 + √961 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "79",
+        "image": ""
+      },
+      {
+        "text": "81",
+        "image": ""
+      },
+      {
+        "text": "83",
+        "image": ""
+      },
+      {
+        "text": "85",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "50 + 31 = 81।",
+    "solution_image": ""
+  },
+  {
+    "question": "वह सबसे छोटी संख्या क्या है जिससे 180 को गुणा करने पर यह पूर्ण वर्ग बन जाए?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "180 = 2² × 3² × 5। अतः 5 से गुणा करने पर 900 (पूर्ण वर्ग) बनेगा।",
+    "solution_image": ""
+  },
+  {
+    "question": "√0.01 + √0.81 + √1.21 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2.1",
+        "image": ""
+      },
+      {
+        "text": "2.2",
+        "image": ""
+      },
+      {
+        "text": "1.9",
+        "image": ""
+      },
+      {
+        "text": "2.0",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "0.1 + 0.9 + 1.1 = 2.1।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛1728 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "12³ = 1728।",
+    "solution_image": ""
+  },
+  {
+    "question": "√50 × √18 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√(50 × 18) = √900 = 30।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्नलिखित में से कौन सी संख्या पूर्ण वर्ग नहीं हो सकती?",
+    "image": "",
+    "options": [
+      {
+        "text": "144",
+        "image": ""
+      },
+      {
+        "text": "169",
+        "image": ""
+      },
+      {
+        "text": "173",
+        "image": ""
+      },
+      {
+        "text": "196",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "जिस संख्या का इकाई अंक 2, 3, 7 या 8 हो, वह कभी पूर्ण वर्ग नहीं होती।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛216 + ∛64 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 + 4 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "√1024 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "28",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "34",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "32 × 32 = 1024।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि √x / 12 = 3, तो x का मान क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "144",
+        "image": ""
+      },
+      {
+        "text": "1296",
+        "image": ""
+      },
+      {
+        "text": "1024",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "√x = 36 ⇒ x = 36² = 1296।",
+    "solution_image": ""
+  },
+  {
+    "question": "√(20 + √25) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√(20 + 5) = √25 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "वह सबसे छोटी संख्या क्या है जिससे 250 को भाग देने पर वह पूर्ण वर्ग बन जाए?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "250 ÷ 10 = 25, जो एक पूर्ण वर्ग (5²) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "√1600 ÷ √64 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "40 ÷ 8 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛512 × ∛27 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8 × 3 = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि √2 = 1.414, तो √8 का मान लगभग क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2.414",
+        "image": ""
+      },
+      {
+        "text": "2.828",
+        "image": ""
+      },
+      {
+        "text": "3.141",
+        "image": ""
+      },
+      {
+        "text": "2.236",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√8 = 2√2 = 2 × 1.414 = 2.828।",
+    "solution_image": ""
+  },
+  {
+    "question": "√361 + √441 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "38",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      },
+      {
+        "text": "44",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "19 + 21 = 40।",
+    "solution_image": ""
+  },
+  {
+    "question": "चार अंकों की सबसे छोटी पूर्ण वर्ग संख्या कौन सी है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1000",
+        "image": ""
+      },
+      {
+        "text": "1024",
+        "image": ""
+      },
+      {
+        "text": "1089",
+        "image": ""
+      },
+      {
+        "text": "1156",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "32² = 1024 सबसे छोटी चार अंकों की पूर्ण वर्ग संख्या है।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛125 - ∛8 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5 - 2 = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "√(49 × 81) का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "56",
+        "image": ""
+      },
+      {
+        "text": "63",
+        "image": ""
+      },
+      {
+        "text": "72",
+        "image": ""
+      },
+      {
+        "text": "81",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "7 × 9 = 63।",
+    "solution_image": ""
+  },
+  {
+    "question": "√12 + √12 + √12 + ... ∞ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "12 = 3 × 4। '+' चिह्न होने पर बड़ा गुणनखंड उत्तर होता है = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "√20 - √20 - √20 - ... ∞ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 = 4 × 5। '-' चिह्न होने पर छोटा गुणनखंड उत्तर होता है = 4।",
+    "solution_image": ""
+  },
+  {
+    "question": "0.0001 का वर्गमूल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.1",
+        "image": ""
+      },
+      {
+        "text": "0.01",
+        "image": ""
+      },
+      {
+        "text": "0.001",
+        "image": ""
+      },
+      {
+        "text": "0.0001",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "0.01 × 0.01 = 0.0001।",
+    "solution_image": ""
+  },
+  {
+    "question": "∛1000 + √100 का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10 + 10 = 20।",
+    "solution_image": ""
+  }
+]
