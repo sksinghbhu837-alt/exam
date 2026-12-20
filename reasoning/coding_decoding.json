@@ -1,0 +1,752 @@
+[
+  {
+    "question": "यदि किसी कूट भाषा में CAT को DBU लिखा जाता है, तो DOG को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "EPH",
+        "image": ""
+      },
+      {
+        "text": "EPG",
+        "image": ""
+      },
+      {
+        "text": "DPH",
+        "image": ""
+      },
+      {
+        "text": "FOI",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1 जोड़ा गया है: D+1=E, O+1=P, G+1=H।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में APPLE को BQQMF लिखा जाता है, तो MANGO को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "NBOHP",
+        "image": ""
+      },
+      {
+        "text": "NBOIP",
+        "image": ""
+      },
+      {
+        "text": "MBOHP",
+        "image": ""
+      },
+      {
+        "text": "NCOHP",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1: M+1=N, A+1=B, N+1=O, G+1=H, O+1=P।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में RAM को 32 लिखा जाता है (R=18, A=1, M=13), तो PEN को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "34",
+        "image": ""
+      },
+      {
+        "text": "37",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "P(16) + E(5) + N(14) = 35।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि Z = 52 और ACT = 48 है, तो BAT को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "39",
+        "image": ""
+      },
+      {
+        "text": "41",
+        "image": ""
+      },
+      {
+        "text": "44",
+        "image": ""
+      },
+      {
+        "text": "46",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "सभी अक्षरों के मान का योग × 2: B(2)+A(1)+T(20)=23, 23×2=46।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में WATER को RETAW लिखा जाता है, तो GLASS को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "SSALG",
+        "image": ""
+      },
+      {
+        "text": "SLAGS",
+        "image": ""
+      },
+      {
+        "text": "GLSSA",
+        "image": ""
+      },
+      {
+        "text": "SSLGA",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "शब्द के अक्षरों को उल्टे क्रम में लिखा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'लाल' को 'नीला', 'नीले' को 'हरा' और 'हरे' को 'पीला' कहा जाए, तो स्वच्छ आकाश का रंग कैसा होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "लाल",
+        "image": ""
+      },
+      {
+        "text": "नीला",
+        "image": ""
+      },
+      {
+        "text": "हरा",
+        "image": ""
+      },
+      {
+        "text": "पीला",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "आकाश नीला होता है और नीले को 'हरा' कहा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में BOOK को 43 लिखा जाता है, तो PEN को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "38",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "अक्षरों के स्थानीय मानों का योग: P(16)+E(5)+N(14)=35।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि DELHI को CCIDD लिखा जाता है, तो BOMBAY को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "AJMTVT",
+        "image": ""
+      },
+      {
+        "text": "AMJXVS",
+        "image": ""
+      },
+      {
+        "text": "MJXVSU",
+        "image": ""
+      },
+      {
+        "text": "WXYZAX",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्रमशः -1, -2, -3, -4, -5, -6 घटाया गया है: B-1=A, O-2=M, M-3=J, B-4=X, A-5=V, Y-6=S।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में A=1, B=2 ... हो, तो DOG का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "D(4) + O(15) + G(7) = 26।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में SUN को TVO लिखा जाए, तो MOON को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "NPPO",
+        "image": ""
+      },
+      {
+        "text": "NPOP",
+        "image": ""
+      },
+      {
+        "text": "MPPO",
+        "image": ""
+      },
+      {
+        "text": "NQPO",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1: M+1=N, O+1=P, O+1=P, N+1=O।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'हवा' को 'पानी', 'पानी' को 'आग' और 'आग' को 'मिट्टी' कहा जाए, तो प्यास लगने पर क्या पिएँगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "हवा",
+        "image": ""
+      },
+      {
+        "text": "पानी",
+        "image": ""
+      },
+      {
+        "text": "आग",
+        "image": ""
+      },
+      {
+        "text": "मिट्टी",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्यास लगने पर पानी पीते हैं और पानी को 'आग' कहा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में GO = 32 और SHE = 49 है, तो SOME को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "56",
+        "image": ""
+      },
+      {
+        "text": "58",
+        "image": ""
+      },
+      {
+        "text": "62",
+        "image": ""
+      },
+      {
+        "text": "64",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "विपरीत अक्षरों के मानों का योग: S(8)+O(12)+M(14)+E(22) = 56।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदिकिसी कूट भाषा में KING को LJOH लिखा जाए, तो QUEEN को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "RVFFO",
+        "image": ""
+      },
+      {
+        "text": "RVFEO",
+        "image": ""
+      },
+      {
+        "text": "SVFFO",
+        "image": ""
+      },
+      {
+        "text": "RVEFO",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1: Q→R, U→V, E→F, E→F, N→O।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 123 का अर्थ 'गरम फिल्टर कॉफी', 356 का अर्थ 'बहुत गरम दिन' हो, तो 'गरम' का कूट क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "दोनों वाक्यों में 'गरम' और अंक '3' उभयनिष्ठ हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि ROSE को 6821, CHAIR को 73456 और PREACH को 961473 लिखा जाता है, तो SEARCH को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "214673",
+        "image": ""
+      },
+      {
+        "text": "214763",
+        "image": ""
+      },
+      {
+        "text": "241673",
+        "image": ""
+      },
+      {
+        "text": "216473",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "S=2, E=1, A=4, R=6, C=7, H=3।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में ABC को ZYX लिखा जाए, तो CAT को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "XZG",
+        "image": ""
+      },
+      {
+        "text": "YZG",
+        "image": ""
+      },
+      {
+        "text": "XAG",
+        "image": ""
+      },
+      {
+        "text": "XZH",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "विपरीत अक्षर: C↔X, A↔Z, T↔G।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'पुस्तक' को 'कलम', 'कलम' को 'रबर' और 'रबर' को 'बस्ता' कहा जाए, तो लिखने के लिए किसका उपयोग होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "पुस्तक",
+        "image": ""
+      },
+      {
+        "text": "कलम",
+        "image": ""
+      },
+      {
+        "text": "रबर",
+        "image": ""
+      },
+      {
+        "text": "बस्ता",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "लिखने के लिए कलम का उपयोग होता है और कलम को 'रबर' कहा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में INDIA को JOEJB लिखा जाए, तो NEPAL को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "OFQBM",
+        "image": ""
+      },
+      {
+        "text": "OFQBN",
+        "image": ""
+      },
+      {
+        "text": "NFQBM",
+        "image": ""
+      },
+      {
+        "text": "OFRBM",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1 जोड़ा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि E=5 और HOTEL=60 है, तो LAMB का कूट क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "L(12)+A(1)+M(13)+B(2) = 28।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में FISH को EHRG लिखा जाए, तो JUNGLE को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "ITMFKD",
+        "image": ""
+      },
+      {
+        "text": "ITNFKD",
+        "image": ""
+      },
+      {
+        "text": "KVMHMF",
+        "image": ""
+      },
+      {
+        "text": "ITMFKE",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में -1 किया गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में TIGER को QDFHS लिखा जाए, तो उसी पैटर्न से अक्षरों में क्या किया गया है?",
+    "image": "",
+    "options": [
+      {
+        "text": "उल्टा करके -1",
+        "image": ""
+      },
+      {
+        "text": "+1",
+        "image": ""
+      },
+      {
+        "text": "+2",
+        "image": ""
+      },
+      {
+        "text": "उल्टा करके +1",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "TIGER का उल्टा REGIT है; R-1=Q, E-1=D, G-1=F, I-1=H, T-1=S।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'सफेद' को 'काला', 'काला' को 'लाल' और 'लाल' को 'नीला' कहा जाए, तो दूध का रंग कैसा होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "सफेद",
+        "image": ""
+      },
+      {
+        "text": "काला",
+        "image": ""
+      },
+      {
+        "text": "लाल",
+        "image": ""
+      },
+      {
+        "text": "नीला",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दूध सफेद होता है और सफेद को 'काला' कहा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में MONKEY को XDJMNL लिखा जाए, तो प्रत्येक अक्षर के साथ उल्टे क्रम में क्या हुआ है?",
+    "image": "",
+    "options": [
+      {
+        "text": "-1",
+        "image": ""
+      },
+      {
+        "text": "+1",
+        "image": ""
+      },
+      {
+        "text": "+2",
+        "image": ""
+      },
+      {
+        "text": "-2",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "Y-1=X, E-1=D, K-1=J, N-1=M, O-1=N, M-1=L।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि AT = 20 और BAT = 40 है, तो CAT का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "70",
+        "image": ""
+      },
+      {
+        "text": "80",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के मानों का गुणनफल: C(3)×A(1)×T(20) = 60।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में DEAR को 45118 लिखा जाए, तो FEAR को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "65118",
+        "image": ""
+      },
+      {
+        "text": "65119",
+        "image": ""
+      },
+      {
+        "text": "55118",
+        "image": ""
+      },
+      {
+        "text": "64118",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "F=6, E=5, A=1, R=18।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 246 को 'तेज हवा चली' और 489 को 'ठंडी हवा बहती' लिखा जाए, तो 'हवा' का कूट क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दोनों में 'हवा' और '4' उभयनिष्ठ हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में BOX को CPY लिखा जाए, तो TOY को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "UPZ",
+        "image": ""
+      },
+      {
+        "text": "UQZ",
+        "image": ""
+      },
+      {
+        "text": "VPZ",
+        "image": ""
+      },
+      {
+        "text": "UPY",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर में +1: T+1=U, O+1=P, Y+1=Z।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 'सूर्य' को 'चंद्रमा', 'चंद्रमा' को 'तारा' कहा जाए, तो दिन में प्रकाश कौन देता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "सूर्य",
+        "image": ""
+      },
+      {
+        "text": "चंद्रमा",
+        "image": ""
+      },
+      {
+        "text": "तारा",
+        "image": ""
+      },
+      {
+        "text": "ग्रह",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दिन में सूर्य प्रकाश देता है और सूर्य को 'चंद्रमा' कहा गया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी कूट भाषा में PEN को 16-5-14 लिखा जाता है, तो BOOK को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2-15-15-11",
+        "image": ""
+      },
+      {
+        "text": "2-14-14-11",
+        "image": ""
+      },
+      {
+        "text": "2-15-15-12",
+        "image": ""
+      },
+      {
+        "text": "3-15-15-11",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "B=2, O=15, O=15, K=11।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदिकिसी कूट भाषा में ABCD को ZYXW लिखा जाता है, तो EFGH को क्या लिखा जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "VUTS",
+        "image": ""
+      },
+      {
+        "text": "UTSR",
+        "image": ""
+      },
+      {
+        "text": "WXYZ",
+        "image": ""
+      },
+      {
+        "text": "STUV",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रत्येक अक्षर का विपरीत अक्षर: E↔V, F↔U, G↔T, H↔S।",
+    "solution_image": ""
+  }
+]
