@@ -1,0 +1,752 @@
+[
+  {
+    "question": "प्रथम 5 प्राकृतिक संख्याओं का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "2.5",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "3.5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(1+2+3+4+5)/5 = 15/5 = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "प्रथम 10 सम प्राकृतिक संख्याओं का औसत कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "10.5",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रथम n सम संख्याओं का औसत = n + 1 = 10 + 1 = 11।",
+    "solution_image": ""
+  },
+  {
+    "question": "प्रथम 15 विषम प्राकृतिक संख्याओं का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रथम n विषम संख्याओं का औसत सदैव n ही होता है = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "5 क्रमागत संख्याओं का औसत 20 है। सबसे बड़ी संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "22",
+        "image": ""
+      },
+      {
+        "text": "23",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्रमागत संख्याएँ: 18, 19, 20, 21, 22। सबसे बड़ी संख्या = 22।",
+    "solution_image": ""
+  },
+  {
+    "question": "10, 20, 30, 40 और 50 का औसत कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समान अंतर होने पर बीच वाली संख्या ही औसत होती है = 30।",
+    "solution_image": ""
+  },
+  {
+    "question": "4 संख्याओं का औसत 15 है। यदि एक संख्या 20 और जोड़ दी जाए, तो नया औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "17",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "नया योग = (4×15)+20 = 80। नया औसत = 80/5 = 16।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कक्षा में 20 छात्रों की औसत आयु 12 वर्ष है। यदि शिक्षक की आयु भी शामिल कर ली जाए, तो औसत 1 वर्ष बढ़ जाता है। शिक्षक की आयु क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "31 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "32 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "33 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "35 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "शिक्षक की आयु = (21×13) - (20×12) = 273 - 240 = 33 वर्ष।",
+    "solution_image": ""
+  },
+  {
+    "question": "3 के प्रथम 5 गुणजों (Multiples) का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3, 6, 9, 12, 15 का औसत = 9।",
+    "solution_image": ""
+  },
+  {
+    "question": "प्रथम 5 अभाज्य संख्याओं (Prime Numbers) का औसत क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "5.2",
+        "image": ""
+      },
+      {
+        "text": "5.4",
+        "image": ""
+      },
+      {
+        "text": "5.6",
+        "image": ""
+      },
+      {
+        "text": "5.8",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(2+3+5+7+11)/5 = 28/5 = 5.6।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कार A से B तक 40 km/h की चाल से जाती है और 60 km/h की चाल से वापस लौटती है। पूरी यात्रा की औसत चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "45 km/h",
+        "image": ""
+      },
+      {
+        "text": "48 km/h",
+        "image": ""
+      },
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "52 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सूत्र: 2xy/(x+y) = (2×40×60)/100 = 48 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "7 संख्याओं का औसत 20 है। यदि प्रत्येक संख्या में 5 जोड़ दिया जाए, तो नया औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक संख्या में 5 जोड़ने पर औसत भी 5 बढ़ जाता है = 20 + 5 = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "5 संख्याओं का औसत 12 है। यदि प्रत्येक संख्या को 3 से गुणा किया जाए, तो नया औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      },
+      {
+        "text": "48",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "नया औसत = 12 × 3 = 36।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 से 99 तक की सभी प्राकृतिक संख्याओं का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "49",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "51",
+        "image": ""
+      },
+      {
+        "text": "50.5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(प्रथम + अंतिम)/2 = (1 + 99)/2 = 50।",
+    "solution_image": ""
+  },
+  {
+    "question": "3 क्रमागत सम संख्याओं का औसत 14 है। सबसे छोटी संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "संख्याएँ: 12, 14, 16। सबसे छोटी = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बल्लेबाज 10 पारियों में 500 रन बनाता है। उसका औसत स्कोर कितना है?",
+    "image": "",
+    "options": [
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "45",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "55",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "500 / 10 = 50 रन।",
+    "solution_image": ""
+  },
+  {
+    "question": "2, 4, 6, x का औसत 5 है, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "12 + x = 20 ⇒ x = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "6 सदस्यों के एक परिवार की औसत आयु 25 वर्ष है। परिवार की कुल आयु का योग कितना है?",
+    "image": "",
+    "options": [
+      {
+        "text": "120 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "140 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "150 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "160 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "6 × 25 = 150 वर्ष।",
+    "solution_image": ""
+  },
+  {
+    "question": "3 संख्याओं का औसत 10 है। यदि पहली दो संख्याएँ 8 और 12 हों, तो तीसरी संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "30 - (8 + 12) = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "10 छात्रों का औसत वजन 40 kg है। यदि एक 50 kg के छात्र के स्थान पर एक नया छात्र आ जाए और औसत वजन 1 kg बढ़ जाए, तो नए छात्र का वजन क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "55 kg",
+        "image": ""
+      },
+      {
+        "text": "60 kg",
+        "image": ""
+      },
+      {
+        "text": "65 kg",
+        "image": ""
+      },
+      {
+        "text": "70 kg",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "नए छात्र का वजन = 50 + (10 × 1) = 60 kg।",
+    "solution_image": ""
+  },
+  {
+    "question": "प्रथम 50 प्राकृतिक संख्याओं का औसत कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "25.5",
+        "image": ""
+      },
+      {
+        "text": "26",
+        "image": ""
+      },
+      {
+        "text": "26.5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(1 + 50)/2 = 25.5।",
+    "solution_image": ""
+  },
+  {
+    "question": "4 क्रमागत विषम संख्याओं का औसत 24 है। सबसे बड़ी संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "29",
+        "image": ""
+      },
+      {
+        "text": "31",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "संख्याएँ: 21, 23, 25, 27। सबसे बड़ी = 27।",
+    "solution_image": ""
+  },
+  {
+    "question": "10, 15, 25, 30 का औसत कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "22",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "80 / 4 = 20।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी कक्षा में 10 लड़कों का औसत वजन 50 kg और 10 लड़कियों का औसत वजन 40 kg है। पूरी कक्षा का औसत वजन क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "42 kg",
+        "image": ""
+      },
+      {
+        "text": "45 kg",
+        "image": ""
+      },
+      {
+        "text": "46 kg",
+        "image": ""
+      },
+      {
+        "text": "48 kg",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(500 + 400)/20 = 900/20 = 45 kg।",
+    "solution_image": ""
+  },
+  {
+    "question": "A और B की औसत आयु 20 वर्ष है। यदि C की आयु जोड़ने पर औसत 22 वर्ष हो जाता है, तो C की आयु क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "24 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "26 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "28 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "30 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(3×22) - (2×20) = 66 - 40 = 26 वर्ष।",
+    "solution_image": ""
+  },
+  {
+    "question": "5 के प्रथम 4 गुणजों का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12.5",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "17.5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(5+10+15+20)/4 = 50/4 = 12.5।",
+    "solution_image": ""
+  },
+  {
+    "question": "1, 4, 9, 16, 25 का औसत कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "11",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "55 / 5 = 11।",
+    "solution_image": ""
+  },
+  {
+    "question": "सोमवार, मंगलवार और बुधवार का औसत तापमान 30°C था। यदि मंगलवार और बुधवार का औसत 32°C था, तो सोमवार का तापमान क्या था?",
+    "image": "",
+    "options": [
+      {
+        "text": "24°C",
+        "image": ""
+      },
+      {
+        "text": "26°C",
+        "image": ""
+      },
+      {
+        "text": "28°C",
+        "image": ""
+      },
+      {
+        "text": "30°C",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "90 - 64 = 26°C।",
+    "solution_image": ""
+  },
+  {
+    "question": "शून्य (0), 10 और 20 का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(0 + 10 + 20)/3 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "8 संख्याओं का औसत 14 है। यदि उनमें से 6 संख्याओं का औसत 16 है, तो शेष 2 संख्याओं का औसत क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(112 - 96)/2 = 16/2 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक व्यक्ति ने 3 विषयों में 70, 80 और 90 अंक प्राप्त किए। उसका औसत अंक क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "75",
+        "image": ""
+      },
+      {
+        "text": "80",
+        "image": ""
+      },
+      {
+        "text": "85",
+        "image": ""
+      },
+      {
+        "text": "90",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "240 / 3 = 80।",
+    "solution_image": ""
+  }
+]

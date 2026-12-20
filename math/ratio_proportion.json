@@ -1,0 +1,752 @@
+[
+  {
+    "question": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : B : C क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8 : 12 : 15",
+        "image": ""
+      },
+      {
+        "text": "2 : 3 : 5",
+        "image": ""
+      },
+      {
+        "text": "6 : 12 : 15",
+        "image": ""
+      },
+      {
+        "text": "8 : 10 : 15",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "A:B = 8:12, B:C = 12:15। अतः A:B:C = 8 : 12 : 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "4 और 9 का मध्यानुपाती (Mean Proportional) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "6.5",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "मध्यानुपाती = √(4 × 9) = √36 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "6 और 12 का तृतीयानुपाती (Third Proportional) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "तृतीयानुपाती = b²/a = (12 × 12)/6 = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "3, 4 और 9 का चतुर्थानुपाती (Fourth Proportional) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चतुर्थानुपाती = (b × c)/a = (4 × 9)/3 = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "₹500 को A और B में 2 : 3 के अनुपात में बाँटने पर A को कितने रुपये मिलेंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹150",
+        "image": ""
+      },
+      {
+        "text": "₹200",
+        "image": ""
+      },
+      {
+        "text": "₹250",
+        "image": ""
+      },
+      {
+        "text": "₹300",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुल भाग = 2+3=5। A का हिस्सा = (2/5) × 500 = ₹200।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो संख्याओं का अनुपात 3 : 5 है और उनका योग 80 है। बड़ी संख्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "30",
+        "image": ""
+      },
+      {
+        "text": "40",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      },
+      {
+        "text": "60",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "8x = 80 ⇒ x = 10। बड़ी संख्या = 5 × 10 = 50।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो संख्याओं का अनुपात 4 : 7 है और उनका अंतर 18 है। छोटी संख्या क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "28",
+        "image": ""
+      },
+      {
+        "text": "42",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3x = 18 ⇒ x = 6। छोटी संख्या = 4 × 6 = 24।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2A = 3B = 4C हो, तो A : B : C क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3 : 4",
+        "image": ""
+      },
+      {
+        "text": "4 : 3 : 2",
+        "image": ""
+      },
+      {
+        "text": "6 : 4 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 4 : 6",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "LCM(2,3,4)=12 से भाग देने पर 1/2 : 1/3 : 1/4 = 6 : 4 : 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक थैले में ₹1, 50 पैसे और 25 पैसे के सिक्के 2 : 3 : 4 के अनुपात में हैं। यदि कुल ₹180 हैं, तो 50 पैसे के सिक्कों की संख्या क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "60",
+        "image": ""
+      },
+      {
+        "text": "90",
+        "image": ""
+      },
+      {
+        "text": "120",
+        "image": ""
+      },
+      {
+        "text": "150",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "मान = 2x + 1.5x + 1x = 4.5x = 180 ⇒ x = 40। 50 पैसे के सिक्के = 3×40 = 120।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x : y = 3 : 4 है, तो (2x + 3y) : (3x + 4y) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "18 : 25",
+        "image": ""
+      },
+      {
+        "text": "12 : 25",
+        "image": ""
+      },
+      {
+        "text": "18 : 23",
+        "image": ""
+      },
+      {
+        "text": "15 : 24",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "x=3, y=4 रखने पर: (6+12) : (9+16) = 18 : 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "A और B की आय का अनुपात 5 : 4 है और खर्च का अनुपात 3 : 2 है। यदि प्रत्येक ₹1600 बचाता है, तो A की आय क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹3200",
+        "image": ""
+      },
+      {
+        "text": "₹4000",
+        "image": ""
+      },
+      {
+        "text": "₹4500",
+        "image": ""
+      },
+      {
+        "text": "₹5000",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अंतर समान है (2 यूनिट) = 1600 ⇒ 1 यूनिट = 800। A की आय = 5 × 800 = ₹4000।",
+    "solution_image": ""
+  },
+  {
+    "question": "60 लीटर मिश्रण में दूध और पानी का अनुपात 2 : 1 है। इसमें कितना पानी और मिलाया जाए कि अनुपात 1 : 2 हो जाए?",
+    "image": "",
+    "options": [
+      {
+        "text": "40 लीटर",
+        "image": ""
+      },
+      {
+        "text": "50 लीटर",
+        "image": ""
+      },
+      {
+        "text": "60 लीटर",
+        "image": ""
+      },
+      {
+        "text": "70 लीटर",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "दूध=40L, पानी=20L। 40/(20+x) = 1/2 ⇒ 80 = 20+x ⇒ x = 60 लीटर।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A का 20% = B का 30% है, तो A : B क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 2",
+        "image": ""
+      },
+      {
+        "text": "1 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2A = 3B ⇒ A/B = 3/2 = 3 : 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़ा कोण कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "70°",
+        "image": ""
+      },
+      {
+        "text": "80°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "9x = 180° ⇒ x = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।",
+    "solution_image": ""
+  },
+  {
+    "question": "A और B की वर्तमान आयु का अनुपात 3 : 5 है। 4 वर्ष बाद यह 2 : 3 हो जाता है। A की वर्तमान आयु क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "10 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "12 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "15 वर्ष",
+        "image": ""
+      },
+      {
+        "text": "18 वर्ष",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(3x+4)/(5x+4) = 2/3 ⇒ 9x+12 = 10x+8 ⇒ x = 4। A की आयु = 3×4 = 12 वर्ष।",
+    "solution_image": ""
+  },
+  {
+    "question": "₹1200 को A, B और C में 1 : 2 : 3 के अनुपात में बाँटा गया। C को A से कितना अधिक मिला?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹200",
+        "image": ""
+      },
+      {
+        "text": "₹300",
+        "image": ""
+      },
+      {
+        "text": "₹400",
+        "image": ""
+      },
+      {
+        "text": "₹600",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "6 यूनिट = 1200 ⇒ 1 यूनिट = 200। C - A = (3-1)×200 = ₹400।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a/3 = b/4 = c/7 हो, तो (a + b + c)/c का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(3 + 4 + 7) / 7 = 14 / 7 = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "0.8 और 0.2 का तीसरा समानुपाती (Third Proportional) क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.05",
+        "image": ""
+      },
+      {
+        "text": "0.1",
+        "image": ""
+      },
+      {
+        "text": "0.2",
+        "image": ""
+      },
+      {
+        "text": "0.4",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(0.2)² / 0.8 = 0.04 / 0.8 = 0.05।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो संख्याओं का अनुपात 5 : 6 है। यदि प्रत्येक में 8 जोड़ा जाए, तो अनुपात 7 : 8 हो जाता है। छोटी संख्या क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2 यूनिट = 8 ⇒ 1 यूनिट = 4। छोटी संख्या = 5 × 4 = 20।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A : B = 1 : 2 और B : C = 3 : 4 है, तो A : C क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 : 8",
+        "image": ""
+      },
+      {
+        "text": "1 : 4",
+        "image": ""
+      },
+      {
+        "text": "2 : 4",
+        "image": ""
+      },
+      {
+        "text": "3 : 6",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "A/C = (A/B) × (B/C) = (1/2) × (3/4) = 3/8।",
+    "solution_image": ""
+  },
+  {
+    "question": "अनुपात 4 : 9 का वर्गमूलानुपात (Sub-duplicate Ratio) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "16 : 81",
+        "image": ""
+      },
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "8 : 27",
+        "image": ""
+      },
+      {
+        "text": "4 : 9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "√4 : √9 = 2 : 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "अनुपात 2 : 3 का वर्गानुपात (Duplicate Ratio) क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "4 : 9",
+        "image": ""
+      },
+      {
+        "text": "8 : 27",
+        "image": ""
+      },
+      {
+        "text": "√2 : √3",
+        "image": ""
+      },
+      {
+        "text": "4 : 6",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "2² : 3² = 4 : 9।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो वर्गों की भुजाओं का अनुपात 3 : 5 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 : 5",
+        "image": ""
+      },
+      {
+        "text": "6 : 10",
+        "image": ""
+      },
+      {
+        "text": "9 : 25",
+        "image": ""
+      },
+      {
+        "text": "27 : 125",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "क्षेत्रफल का अनुपात = 3² : 5² = 9 : 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो वृत्तों की त्रिज्याओं का अनुपात 2 : 3 है। उनकी परिधियों का अनुपात क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "4 : 9",
+        "image": ""
+      },
+      {
+        "text": "8 : 27",
+        "image": ""
+      },
+      {
+        "text": "1 : 2",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "परिधि त्रिज्या के समानुपाती होती है, अतः अनुपात 2 : 3 ही रहेगा।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि A : B = 3 : 4 है, तो A² : B² क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6 : 8",
+        "image": ""
+      },
+      {
+        "text": "9 : 16",
+        "image": ""
+      },
+      {
+        "text": "27 : 64",
+        "image": ""
+      },
+      {
+        "text": "3 : 4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3² : 4² = 9 : 16।",
+    "solution_image": ""
+  },
+  {
+    "question": "₹900 को 2 : 3 : 4 के अनुपात में बाँटने पर सबसे बड़ा हिस्सा कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "₹200",
+        "image": ""
+      },
+      {
+        "text": "₹300",
+        "image": ""
+      },
+      {
+        "text": "₹400",
+        "image": ""
+      },
+      {
+        "text": "₹500",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "9 यूनिट = 900 ⇒ 1 यूनिट = 100। सबसे बड़ा हिस्सा = 4 × 100 = ₹400।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कक्षा में लड़कों और लड़कियों का अनुपात 4 : 3 है। यदि कुल 35 छात्र हैं, तो लड़कियाँ कितनी हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "7 यूनिट = 35 ⇒ 1 यूनिट = 5। लड़कियाँ = 3 × 5 = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 1/2 : 1/3 को सरलतम पूर्णांक अनुपात में लिखें, तो क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "3 : 2",
+        "image": ""
+      },
+      {
+        "text": "1 : 6",
+        "image": ""
+      },
+      {
+        "text": "6 : 1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "6 से गुणा करने पर 3 : 2 प्राप्त होगा।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x : 12 = 5 : 4 है, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4x = 60 ⇒ x = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 : 2 : 3 के अनुपात में तीन संख्याओं के वर्गों का योग 126 है। सबसे छोटी संख्या क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "x² + 4x² + 9x² = 14x² = 126 ⇒ x² = 9 ⇒ x = 3।",
+    "solution_image": ""
+  }
+]
