@@ -1,0 +1,752 @@
+[
+  {
+    "question": "sin²θ + cos²θ का मान सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "त्रिकोणमिति की मूल सर्वसमिका: sin²θ + cos²θ = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin 30° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "√3/2",
+        "image": ""
+      },
+      {
+        "text": "1/√2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "sin 30° = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "cos 60° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "√3/2",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/√2",
+        "image": ""
+      },
+      {
+        "text": "0",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "cos 60° = sin 30° = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan 45° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1/√3",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "√3",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "tan 45° = sin 45° / cos 45° = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan 60° का मान क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/√3",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "√3",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "tan 60° = √3।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin 90° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "sin 90° = 1 और cos 90° = 0 होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "sec²θ - tan²θ का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1 + tan²θ = sec²θ ⇒ sec²θ - tan²θ = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "cosec²θ - cot²θ का मान क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1 + cot²θ = cosec²θ ⇒ cosec²θ - cot²θ = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि sin θ = 3/5 हो, तो cos θ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3/4",
+        "image": ""
+      },
+      {
+        "text": "4/5",
+        "image": ""
+      },
+      {
+        "text": "5/4",
+        "image": ""
+      },
+      {
+        "text": "5/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "आधार = √(5² - 3²) = 4। cos θ = आधार/कर्ण = 4/5।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि tan θ = 4/3 हो, तो sin θ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3/5",
+        "image": ""
+      },
+      {
+        "text": "4/5",
+        "image": ""
+      },
+      {
+        "text": "5/4",
+        "image": ""
+      },
+      {
+        "text": "5/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कर्ण = √(4² + 3²) = 5। sin θ = लम्ब/कर्ण = 4/5।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin (90° - θ) किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "sin θ",
+        "image": ""
+      },
+      {
+        "text": "cos θ",
+        "image": ""
+      },
+      {
+        "text": "tan θ",
+        "image": ""
+      },
+      {
+        "text": "sec θ",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "पूरक कोण सूत्र: sin(90° - θ) = cos θ।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan (90° - θ) किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "tan θ",
+        "image": ""
+      },
+      {
+        "text": "cot θ",
+        "image": ""
+      },
+      {
+        "text": "sec θ",
+        "image": ""
+      },
+      {
+        "text": "cosec θ",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "tan(90° - θ) = cot θ।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan 1° × tan 2° × tan 3° ... tan 89° का मान कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "∞",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "tan 1° × tan 89° = tan 1° × cot 1° = 1। इसी तरह सभी जोड़े 1 हो जाते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "cos 0° + sin 90° का मान कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "cos 0° = 1, sin 90° = 1। योग = 1 + 1 = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "2 tan 30° / (1 + tan²30°) किसके बराबर है?",
+    "image": "",
+    "options": [
+      {
+        "text": "sin 60°",
+        "image": ""
+      },
+      {
+        "text": "cos 60°",
+        "image": ""
+      },
+      {
+        "text": "tan 60°",
+        "image": ""
+      },
+      {
+        "text": "sin 30°",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "2 tan θ / (1 + tan²θ) = sin 2θ = sin 60°।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin 2θ का सही सूत्र क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 sin θ cos θ",
+        "image": ""
+      },
+      {
+        "text": "cos²θ - sin²θ",
+        "image": ""
+      },
+      {
+        "text": "2 sin²θ",
+        "image": ""
+      },
+      {
+        "text": "1 - 2 sin²θ",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "sin 2θ = 2 sin θ cos θ।",
+    "solution_image": ""
+  },
+  {
+    "question": "180° कितने रेडियन (Radian) के बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "π/2 रेडियन",
+        "image": ""
+      },
+      {
+        "text": "π रेडियन",
+        "image": ""
+      },
+      {
+        "text": "2π रेडियन",
+        "image": ""
+      },
+      {
+        "text": "π/4 रेडियन",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "π रेडियन = 180°।",
+    "solution_image": ""
+  },
+  {
+    "question": "π/3 रेडियन कितने डिग्री के बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "30°",
+        "image": ""
+      },
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "180° / 3 = 60°।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin θ का अधिकतम मान कितना हो सकता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "∞",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "sin θ और cos θ का मान सदैव -1 और +1 के बीच होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि sin θ = cos θ (0° ≤ θ ≤ 90°), तो θ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "30°",
+        "image": ""
+      },
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "tan θ = 1 ⇒ θ = 45°।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan θ × cot θ का मान सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "cot θ = 1/tan θ ⇒ गुणनफल = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin θ / cos θ किस त्रिकोणमितीय अनुपात के बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "cot θ",
+        "image": ""
+      },
+      {
+        "text": "tan θ",
+        "image": ""
+      },
+      {
+        "text": "sec θ",
+        "image": ""
+      },
+      {
+        "text": "cosec θ",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "tan θ = sin θ / cos θ।",
+    "solution_image": ""
+  },
+  {
+    "question": "sec θ किसका व्युत्क्रम (Reciprocal) होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "sin θ",
+        "image": ""
+      },
+      {
+        "text": "cos θ",
+        "image": ""
+      },
+      {
+        "text": "tan θ",
+        "image": ""
+      },
+      {
+        "text": "cot θ",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "sec θ = 1 / cos θ।",
+    "solution_image": ""
+  },
+  {
+    "question": "cosec 30° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "√2",
+        "image": ""
+      },
+      {
+        "text": "2/√3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "cosec 30° = 1/sin 30° = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "sec 0° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "अपरिभाषित",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "sec 0° = 1/cos 0° = 1/1 = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि cot θ = 1 हो, तो θ का मान (न्यूनकोण) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "30°",
+        "image": ""
+      },
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "cot 45° = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "sin²30° + cos²30° का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "3/4",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "sin²θ + cos²θ = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "cos 45° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/√2",
+        "image": ""
+      },
+      {
+        "text": "√3/2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "sin 45° = cos 45° = 1/√2।",
+    "solution_image": ""
+  },
+  {
+    "question": "tan 90° का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "√3",
+        "image": ""
+      },
+      {
+        "text": "अपरिभाषित (∞)",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "tan 90° = sin 90° / cos 90° = 1/0 (अपरिभाषित)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2 cos θ = 1 हो, तो θ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "30°",
+        "image": ""
+      },
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "cos θ = 1/2 ⇒ θ = 60°।",
+    "solution_image": ""
+  }
+]

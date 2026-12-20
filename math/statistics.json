@@ -1,0 +1,752 @@
+[
+  {
+    "question": "आंकड़ों 2, 4, 6, 8, 10 का माध्य (Mean) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "माध्य = (2+4+6+8+10)/5 = 30/5 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 3, 5, 7, 9, 11 की माध्यिका (Median) क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "आरोही क्रम में बीच की संख्या ही माध्यिका होती है = 7।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 2, 5, 2, 8, 2, 5, 9 का बहुलक (Mode) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "जो संख्या सबसे अधिक बार आती है वही बहुलक कहलाती है (2 तीन बार आया है)।",
+    "solution_image": ""
+  },
+  {
+    "question": "माध्य (Mean), माध्यिका (Median) और बहुलक (Mode) के बीच सही संबंध क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "बहुलक = 3 माध्यिका - 2 माध्य",
+        "image": ""
+      },
+      {
+        "text": "बहुलक = 2 माध्यिका - 3 माध्य",
+        "image": ""
+      },
+      {
+        "text": "बहुलक = 3 माध्य - 2 माध्यिका",
+        "image": ""
+      },
+      {
+        "text": "बहुलक = माध्य + माध्यिका",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "प्रयोगसिद्ध सूत्र: Mode = 3 Median - 2 Mean।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 10, 20, 5, 30, 15 का परिसर (Range) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "परिसर = अधिकतम मान - न्यूनतम मान = 30 - 5 = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी बंटन का माध्य 10 और माध्यिका 12 हो, तो बहुलक क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बहुलक = 3(12) - 2(10) = 36 - 20 = 16।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 1, 2, 3, 4, 5, 6 की माध्यिका (Median) क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "3.5",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "4.5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बीच के दो पदों का औसत = (3 + 4)/2 = 3.5।",
+    "solution_image": ""
+  },
+  {
+    "question": "मानक विचलन (Standard Deviation) और प्रसरण (Variance) के बीच क्या संबंध है?",
+    "image": "",
+    "options": [
+      {
+        "text": "प्रसरण = (मानक विचलन)²",
+        "image": ""
+      },
+      {
+        "text": "मानक विचलन = (प्रसरण)²",
+        "image": ""
+      },
+      {
+        "text": "दोनों बराबर हैं",
+        "image": ""
+      },
+      {
+        "text": "प्रसरण = 2 × मानक विचलन",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "मानक विचलन प्रसरण का धनात्मक वर्गमूल होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी डेटा का मानक विचलन 5 है, तो प्रसरण (Variance) कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "√5",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "प्रसरण = (5)² = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी डेटा का प्रसरण 64 है, तो मानक विचलन (SD) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "32",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "SD = √64 = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 4, 4, 4, 4 का मानक विचलन कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "जब सभी मान समान हों तो विचलन शून्य होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "प्रथम 5 विषम संख्याओं (1, 3, 5, 7, 9) का माध्य क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "25 / 5 = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "बंटन 7, 3, 5, 1, 9 की माध्यिका ज्ञात करने के लिए पहला कदम क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "जोड़ना",
+        "image": ""
+      },
+      {
+        "text": "आरोही या अवरोही क्रम में व्यवस्थित करना",
+        "image": ""
+      },
+      {
+        "text": "गुणा करना",
+        "image": ""
+      },
+      {
+        "text": "भाग देना",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "माध्यिका के लिए आंकड़ों को क्रमबद्ध करना अनिवार्य है: 1, 3, 5, 7, 9 ⇒ माध्यिका = 5।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि माध्य = 20 और मानक विचलन = 4 है, तो विचरण गुणांक (Coefficient of Variation) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      },
+      {
+        "text": "40%",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "CV = (SD / Mean) × 100 = (4/20) × 100 = 20%।",
+    "solution_image": ""
+  },
+  {
+    "question": "केंद्रीय प्रवृत्ति की सबसे अधिक उपयोग की जाने वाली माप कौन सी है?",
+    "image": "",
+    "options": [
+      {
+        "text": "परिसर",
+        "image": ""
+      },
+      {
+        "text": "माध्य (Mean)",
+        "image": ""
+      },
+      {
+        "text": "प्रसरण",
+        "image": ""
+      },
+      {
+        "text": "मानक विचलन",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समांतर माध्य (Mean) केंद्रीय प्रवृत्ति की सर्वप्रमुख माप है।",
+    "solution_image": ""
+  },
+  {
+    "question": "4, 8, 12, 16 का समांतर माध्य क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "40 / 4 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 5, 7, 5, 9, 7, 5, 3 का बहुलक क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "7",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5 सबसे अधिक (3 बार) आया है।",
+    "solution_image": ""
+  },
+  {
+    "question": "संचयी बारंबारता वक्र (Cumulative Frequency Curve) को क्या कहते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "आयतचित्र",
+        "image": ""
+      },
+      {
+        "text": "ओजाइव (Ogive / तोरण)",
+        "image": ""
+      },
+      {
+        "text": "पाई चार्ट",
+        "image": ""
+      },
+      {
+        "text": "दंड आरेख",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "संचयी बारंबारता वक्र को ओजाइव कहते हैं, जिससे माध्यिका ज्ञात की जाती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "पाई चार्ट (Pie Chart) के केंद्र पर कुल कोण कितने डिग्री का होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      },
+      {
+        "text": "100°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "संपूर्ण वृत्त 360° (100%) का होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि पाई चार्ट में किसी मद का प्रतिशत 25% है, तो उसका केंद्रीय कोण कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "120°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "25% of 360° = 90°।",
+    "solution_image": ""
+  },
+  {
+    "question": "आयतचित्र (Histogram) से ग्राफीय विधि द्वारा किसकी गणना की जाती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "माध्य",
+        "image": ""
+      },
+      {
+        "text": "बहुलक (Mode)",
+        "image": ""
+      },
+      {
+        "text": "माध्यिका",
+        "image": ""
+      },
+      {
+        "text": "परिसर",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "हिस्टोग्राम से बहुलक (Mode) ज्ञात किया जाता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि सभी प्रेक्षणों में 5 जोड़ दिया जाए, तो मानक विचलन पर क्या प्रभाव पड़ेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 बढ़ जाएगा",
+        "image": ""
+      },
+      {
+        "text": "5 घट जाएगा",
+        "image": ""
+      },
+      {
+        "text": "अपरिवर्तित रहेगा",
+        "image": ""
+      },
+      {
+        "text": "दोगुना हो जाएगा",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "मानक विचलन मूल बिंदु के परिवर्तन (जोड़ने/घटाने) से स्वतंत्र होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x, x+2, x+4 का माध्य 10 है, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बीच वाली संख्या x+2 = 10 ⇒ x = 8।",
+    "solution_image": ""
+  },
+  {
+    "question": "वर्ग अंतराल 10 - 20 का वर्ग चिह्न (Class Mark / मध्य बिंदु) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(10 + 20) / 2 = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "वर्ग अंतराल 20 - 30 का वर्ग आकार (Class Size) कितना है?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "50",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "30 - 20 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "3 और 12 का गुणोत्तर माध्य (Geometric Mean) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "7.5",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "GM = √(3 × 12) = √36 = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "आंकड़ों 12, 15, 18, 21, 24 का परिसर (Range) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "24 - 12 = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी बंटन के लिए माध्य और माध्यिका दोनों 15 हों, तो बहुलक क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "15",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      },
+      {
+        "text": "30",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3(15) - 2(15) = 15।",
+    "solution_image": ""
+  },
+  {
+    "question": "टैली चिह्न (Tally Marks) |||| को किस संख्या से दर्शाया जाता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "4 खड़ी रेखाएँ 4 को और उन्हें तिरछा काटने वाली पाँचवीं रेखा 5 को दर्शाती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी डेटा के सभी मानों का उसके समांतर माध्य से लिए गए विचलनों का योग सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "माध्य के बराबर",
+        "image": ""
+      },
+      {
+        "text": "अनंत",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "Σ(x - x̄) = 0 सदैव शून्य होता है।",
+    "solution_image": ""
+  }
+]

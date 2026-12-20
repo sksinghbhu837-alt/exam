@@ -1,0 +1,752 @@
+[
+  {
+    "question": "एक निश्चित घटना (Sure Event) की प्रायिकता (Probability) सदैव कितनी होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "निश्चित घटना की प्रायिकता 1 और असंभव घटना की प्रायिकता 0 होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक असंभव घटना (Impossible Event) की प्रायिकता क्या होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "-1",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "असंभव घटना की प्रायिकता सदैव 0 होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्नलिखित में से कौन सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?",
+    "image": "",
+    "options": [
+      {
+        "text": "2/3",
+        "image": ""
+      },
+      {
+        "text": "0.5",
+        "image": ""
+      },
+      {
+        "text": "15%",
+        "image": ""
+      },
+      {
+        "text": "-0.5",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "प्रायिकता का मान सदैव 0 और 1 के बीच होता है, यह कभी ऋणात्मक नहीं हो सकता।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक सिक्के को एक बार उछालने पर चित (Head) आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "0",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "कुल परिणाम = 2 (H, T)। अनुकूल = 1 (H)। प्रायिकता = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे (Dice) को फेंकने पर सम संख्या (2, 4, 6) आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "2/3",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अनुकूल = 3, कुल = 6 ⇒ 3/6 = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे को फेंकने पर अभाज्य संख्या (2, 3, 5) आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "2/3",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अभाज्य संख्याएँ = 2, 3, 5 (कुल 3)। प्रायिकता = 3/6 = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे को फेंकने पर संख्या 4 से बड़ी संख्या आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "2/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अनुकूल = 2 (5, 6)। कुल = 6 ⇒ 2/6 = 1/3।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो सिक्कों को एक साथ उछालने पर कुल कितने संभावित परिणाम होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2² = 4 परिणाम: HH, HT, TH, TT।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो सिक्कों को एक साथ उछालने पर दोनों पर चित (HH) आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "3/4",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अनुकूल = 1 (HH), कुल = 4 ⇒ 1/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो पासों को एक साथ फेंकने पर कुल कितने परिणाम (Sample Space) प्राप्त होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "24",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "6 × 6 = 36 परिणाम।",
+    "solution_image": ""
+  },
+  {
+    "question": "ताश की एक गड्डी (52 पत्ते) में से एक इक्का (Ace) निकालने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/52",
+        "image": ""
+      },
+      {
+        "text": "1/13",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "4/13",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "गड्डी में 4 इक्के होते हैं: 4/52 = 1/13।",
+    "solution_image": ""
+  },
+  {
+    "question": "ताश की एक गड्डी से एक लाल पत्ता (हार्ट या डायमंड) निकालने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/13",
+        "image": ""
+      },
+      {
+        "text": "3/4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "26 लाल पत्ते होते हैं: 26/52 = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक थैले में 3 लाल और 5 नीली गेंदें हैं। एक लाल गेंद निकालने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "3/5",
+        "image": ""
+      },
+      {
+        "text": "3/8",
+        "image": ""
+      },
+      {
+        "text": "5/8",
+        "image": ""
+      },
+      {
+        "text": "1/8",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुल गेंदें = 3+5 = 8। लाल = 3 ⇒ 3/8।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि P(E) = 0.05 है, तो घटना 'E नहीं' होने की प्रायिकता P(E') क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.05",
+        "image": ""
+      },
+      {
+        "text": "0.95",
+        "image": ""
+      },
+      {
+        "text": "0.85",
+        "image": ""
+      },
+      {
+        "text": "0.50",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "P(E') = 1 - P(E) = 1 - 0.05 = 0.95।",
+    "solution_image": ""
+  },
+  {
+    "question": "तीन सिक्कों को एक साथ उछालने पर कुल कितने परिणाम प्राप्त होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "2³ = 8 परिणाम।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे को फेंकने पर संख्या 7 आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/7",
+        "image": ""
+      },
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "पासे में केवल 1 से 6 तक अंक होते हैं, अतः 7 आना असंभव (0) है।",
+    "solution_image": ""
+  },
+  {
+    "question": "ताश की गड्डी में कुल कितने चित्र वाले पत्ते (Face Cards - J, Q, K) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "4 सूट × 3 फेस कार्ड = 12 फेस कार्ड।",
+    "solution_image": ""
+  },
+  {
+    "question": "ताश की गड्डी से एक फेस कार्ड निकालने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/13",
+        "image": ""
+      },
+      {
+        "text": "3/13",
+        "image": ""
+      },
+      {
+        "text": "4/13",
+        "image": ""
+      },
+      {
+        "text": "1/4",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "12/52 = 3/13।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक साधारण वर्ष (Non-leap year) में 53 रविवार आने की प्रायिकता क्या होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/7",
+        "image": ""
+      },
+      {
+        "text": "2/7",
+        "image": ""
+      },
+      {
+        "text": "3/7",
+        "image": ""
+      },
+      {
+        "text": "1/52",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "365 दिन = 52 सप्ताह + 1 अतिरिक्त दिन। प्रायिकता = 1/7।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक लीप वर्ष (Leap Year) में 53 रविवार आने की प्रायिकता क्या होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/7",
+        "image": ""
+      },
+      {
+        "text": "2/7",
+        "image": ""
+      },
+      {
+        "text": "3/7",
+        "image": ""
+      },
+      {
+        "text": "1/53",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "366 दिन = 52 सप्ताह + 2 अतिरिक्त दिन। प्रायिकता = 2/7।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी प्रयोग की सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "ΣP(E) = 1।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक थैले में 5 सफेद और 5 काली गेंदें हैं। एक काली गेंद निकालने की प्रायिकता क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/5",
+        "image": ""
+      },
+      {
+        "text": "1/10",
+        "image": ""
+      },
+      {
+        "text": "2/5",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "5/10 = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "ताश की गड्डी से हुकुम (Spade) का पत्ता निकालने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/13",
+        "image": ""
+      },
+      {
+        "text": "1/52",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "13/52 = 1/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे को फेंकने पर 3 का गुणज (3 या 6) आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/3",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "2/3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2/6 = 1/3।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो सिक्कों को उछालने पर कम से कम एक चित (At least one Head) आने की प्रायिकता क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/4",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "3/4",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "अनुकूल = 3 (HH, HT, TH)। कुल = 4 ⇒ 3/4।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो पासों को फेंकने पर योग 12 आने की प्रायिकता क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/12",
+        "image": ""
+      },
+      {
+        "text": "1/18",
+        "image": ""
+      },
+      {
+        "text": "1/36",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "केवल (6, 6) = 1 परिणाम। अतः 1/36।",
+    "solution_image": ""
+  },
+  {
+    "question": "अंग्रेजी वर्णमाला (26 अक्षर) से एक स्वर (Vowel) चुनने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "5/26",
+        "image": ""
+      },
+      {
+        "text": "1/26",
+        "image": ""
+      },
+      {
+        "text": "21/26",
+        "image": ""
+      },
+      {
+        "text": "5/21",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "5 स्वर (A, E, I, O, U) होते हैं: 5/26।",
+    "solution_image": ""
+  },
+  {
+    "question": "1 से 10 तक की संख्याओं में से एक सम संख्या चुनने की प्रायिकता क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1/5",
+        "image": ""
+      },
+      {
+        "text": "2/5",
+        "image": ""
+      },
+      {
+        "text": "3/5",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "5/10 = 1/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी खेल को जीतने की प्रायिकता 0.7 है, तो हारने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "0.2",
+        "image": ""
+      },
+      {
+        "text": "0.3",
+        "image": ""
+      },
+      {
+        "text": "0.5",
+        "image": ""
+      },
+      {
+        "text": "0.7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "1 - 0.7 = 0.3।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पासे को एक बार फेंकने पर 1 से 6 के बीच की कोई संख्या आने की प्रायिकता क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1/6",
+        "image": ""
+      },
+      {
+        "text": "1/2",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "यह एक निश्चित घटना है, इसलिए प्रायिकता 1 होगी।",
+    "solution_image": ""
+  }
+]
