@@ -1,0 +1,752 @@
+[
+  {
+    "question": "चाल (Speed) का सही सूत्र क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "दूरी × समय",
+        "image": ""
+      },
+      {
+        "text": "दूरी / समय",
+        "image": ""
+      },
+      {
+        "text": "समय / दूरी",
+        "image": ""
+      },
+      {
+        "text": "दूरी + समय",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चाल = दूरी / समय।",
+    "solution_image": ""
+  },
+  {
+    "question": "72 km/h की चाल को m/s में बदलने पर क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15 m/s",
+        "image": ""
+      },
+      {
+        "text": "20 m/s",
+        "image": ""
+      },
+      {
+        "text": "25 m/s",
+        "image": ""
+      },
+      {
+        "text": "30 m/s",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "72 × (5/18) = 20 m/s।",
+    "solution_image": ""
+  },
+  {
+    "question": "15 m/s की चाल को km/h में बदलने पर क्या प्राप्त होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "45 km/h",
+        "image": ""
+      },
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "54 km/h",
+        "image": ""
+      },
+      {
+        "text": "60 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "15 × (18/5) = 54 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कार 60 km/h की चाल से 4 घंटे में कितनी दूरी तय करेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "200 km",
+        "image": ""
+      },
+      {
+        "text": "220 km",
+        "image": ""
+      },
+      {
+        "text": "240 km",
+        "image": ""
+      },
+      {
+        "text": "260 km",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "60 × 4 = 240 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक व्यक्ति 300 km की दूरी 5 घंटे में तय करता है। उसकी चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "60 km/h",
+        "image": ""
+      },
+      {
+        "text": "65 km/h",
+        "image": ""
+      },
+      {
+        "text": "70 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "300 / 5 = 60 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "90 km/h की चाल से चलती हुई कार 20 सेकंड में कितनी दूरी तय करेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "400 m",
+        "image": ""
+      },
+      {
+        "text": "450 m",
+        "image": ""
+      },
+      {
+        "text": "500 m",
+        "image": ""
+      },
+      {
+        "text": "600 m",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "चाल = 90×5/18 = 25 m/s। दूरी = 25 × 20 = 500 m।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बस A से B तक 40 km/h की चाल से जाती है और 60 km/h से वापस आती है। औसत चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "45 km/h",
+        "image": ""
+      },
+      {
+        "text": "48 km/h",
+        "image": ""
+      },
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "52 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(2×40×60)/(40+60) = 48 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो कारों की चाल का अनुपात 3 : 4 है। समान दूरी तय करने में उनके द्वारा लिए गए समय का अनुपात क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 : 4",
+        "image": ""
+      },
+      {
+        "text": "4 : 3",
+        "image": ""
+      },
+      {
+        "text": "9 : 16",
+        "image": ""
+      },
+      {
+        "text": "16 : 9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दूरी समान होने पर समय चाल का व्युत्क्रमानुपाती होता है = 4 : 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक साइकिल सवार 10 m/s की चाल से 200 मीटर की दूरी कितने सेकंड में तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "15 सेकंड",
+        "image": ""
+      },
+      {
+        "text": "20 सेकंड",
+        "image": ""
+      },
+      {
+        "text": "25 सेकंड",
+        "image": ""
+      },
+      {
+        "text": "30 सेकंड",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "200 / 10 = 20 सेकंड।",
+    "solution_image": ""
+  },
+  {
+    "question": "36 km/h की चाल से चलती हुई गाड़ी 1 मिनट में कितने मीटर चलेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "300 m",
+        "image": ""
+      },
+      {
+        "text": "500 m",
+        "image": ""
+      },
+      {
+        "text": "600 m",
+        "image": ""
+      },
+      {
+        "text": "750 m",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "चाल = 10 m/s। 60 सेकंड में दूरी = 10 × 60 = 600 m।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक धावक 400 मीटर की दूरी 40 सेकंड में तय करता है। उसकी चाल km/h में क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "30 km/h",
+        "image": ""
+      },
+      {
+        "text": "36 km/h",
+        "image": ""
+      },
+      {
+        "text": "40 km/h",
+        "image": ""
+      },
+      {
+        "text": "45 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चाल = 10 m/s = 10 × 18/5 = 36 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक व्यक्ति 5 km/h की चाल से चलकर 20 मिनट में कितनी दूरी तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1.5 km",
+        "image": ""
+      },
+      {
+        "text": "1.67 km",
+        "image": ""
+      },
+      {
+        "text": "2 km",
+        "image": ""
+      },
+      {
+        "text": "2.5 km",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "5 × (20/60) = 5/3 ≈ 1.67 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कार 50 km/h की चाल से 2.5 घंटे में कितनी दूरी तय करेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "100 km",
+        "image": ""
+      },
+      {
+        "text": "120 km",
+        "image": ""
+      },
+      {
+        "text": "125 km",
+        "image": ""
+      },
+      {
+        "text": "150 km",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "50 × 2.5 = 125 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक स्कूटर 45 km/h की चाल से 180 km की दूरी कितने घंटे में तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      },
+      {
+        "text": "6 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "180 / 45 = 4 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो व्यक्ति एक-दूसरे की ओर क्रमशः 4 km/h और 6 km/h की चाल से चल रहे हैं। उनकी सापेक्ष चाल (Relative Speed) क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 km/h",
+        "image": ""
+      },
+      {
+        "text": "5 km/h",
+        "image": ""
+      },
+      {
+        "text": "10 km/h",
+        "image": ""
+      },
+      {
+        "text": "24 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "विपरीत दिशा में सापेक्ष चाल जुड़ जाती है = 4 + 6 = 10 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो कारें एक ही दिशा में क्रमशः 60 km/h और 40 km/h की चाल से चल रही हैं। उनकी सापेक्ष चाल क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "20 km/h",
+        "image": ""
+      },
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "100 km/h",
+        "image": ""
+      },
+      {
+        "text": "30 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "एक ही दिशा में सापेक्ष चाल घट जाती है = 60 - 40 = 20 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि कोई व्यक्ति अपनी सामान्य चाल की 3/4 चाल से चले, तो वह अपने गंतव्य पर 20 मिनट देर से पहुँचता है। सामान्य समय क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "40 मिनट",
+        "image": ""
+      },
+      {
+        "text": "60 मिनट",
+        "image": ""
+      },
+      {
+        "text": "80 मिनट",
+        "image": ""
+      },
+      {
+        "text": "90 मिनट",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सामान्य समय = (3 / (4-3)) × 20 = 60 मिनट।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक हवाई जहाज 800 km/h की चाल से 2400 km की दूरी कितने समय में तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2400 / 800 = 3 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक चोर 10 km/h से भाग रहा है और पुलिस 12 km/h से पीछा कर रही है। यदि उनके बीच की दूरी 200 m हो, तो पुलिस चोर को कितने मिनट में पकड़ लेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "4 मिनट",
+        "image": ""
+      },
+      {
+        "text": "5 मिनट",
+        "image": ""
+      },
+      {
+        "text": "6 मिनट",
+        "image": ""
+      },
+      {
+        "text": "8 मिनट",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "सापेक्ष चाल = 2 km/h = 2000/60 m/min। समय = 200 / (2000/60) = 6 मिनट।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक आदमी 100 km की दूरी 2 घंटे में तय करता है। अगले 200 km की दूरी 4 घंटे में। औसत चाल क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "45 km/h",
+        "image": ""
+      },
+      {
+        "text": "50 km/h",
+        "image": ""
+      },
+      {
+        "text": "55 km/h",
+        "image": ""
+      },
+      {
+        "text": "60 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "कुल दूरी / कुल समय = 300 / 6 = 50 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "54 km/h की चाल कितने m/s के बराबर है?",
+    "image": "",
+    "options": [
+      {
+        "text": "10 m/s",
+        "image": ""
+      },
+      {
+        "text": "12 m/s",
+        "image": ""
+      },
+      {
+        "text": "15 m/s",
+        "image": ""
+      },
+      {
+        "text": "18 m/s",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "54 × 5/18 = 15 m/s।",
+    "solution_image": ""
+  },
+  {
+    "question": "25 m/s की चाल कितने km/h के बराबर है?",
+    "image": "",
+    "options": [
+      {
+        "text": "72 km/h",
+        "image": ""
+      },
+      {
+        "text": "80 km/h",
+        "image": ""
+      },
+      {
+        "text": "90 km/h",
+        "image": ""
+      },
+      {
+        "text": "100 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "25 × 18/5 = 90 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कार की चाल 36 km/h है। वह 10 सेकंड में कितने मीटर चलेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "80 m",
+        "image": ""
+      },
+      {
+        "text": "100 m",
+        "image": ""
+      },
+      {
+        "text": "120 m",
+        "image": ""
+      },
+      {
+        "text": "150 m",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10 m/s × 10 s = 100 m।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक लड़का घर से स्कूल 3 km/h से जाता है और 2 km/h से लौटता है। यदि कुल समय 5 घंटे लगे, तो घर से स्कूल की दूरी क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 km",
+        "image": ""
+      },
+      {
+        "text": "6 km",
+        "image": ""
+      },
+      {
+        "text": "8 km",
+        "image": ""
+      },
+      {
+        "text": "10 km",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "दूरी = (3×2)/(3+2) × 5 = 6 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "108 km/h की चाल को m/s में बदलें:",
+    "image": "",
+    "options": [
+      {
+        "text": "20 m/s",
+        "image": ""
+      },
+      {
+        "text": "25 m/s",
+        "image": ""
+      },
+      {
+        "text": "30 m/s",
+        "image": ""
+      },
+      {
+        "text": "35 m/s",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "108 × 5/18 = 30 m/s।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक धावक 100 मीटर की दौड़ 10 सेकंड में पूरी करता है। उसकी चाल km/h में क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "30 km/h",
+        "image": ""
+      },
+      {
+        "text": "36 km/h",
+        "image": ""
+      },
+      {
+        "text": "40 km/h",
+        "image": ""
+      },
+      {
+        "text": "45 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "10 m/s = 36 km/h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक ट्रेन 60 km/h की चाल से 30 मिनट में कितनी दूरी तय करेगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "20 km",
+        "image": ""
+      },
+      {
+        "text": "25 km",
+        "image": ""
+      },
+      {
+        "text": "30 km",
+        "image": ""
+      },
+      {
+        "text": "40 km",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "60 × 0.5 = 30 km।",
+    "solution_image": ""
+  },
+  {
+    "question": "समय समान होने पर तय की गई दूरी किसके समानुपाती होती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "चाल के",
+        "image": ""
+      },
+      {
+        "text": "चाल के वर्ग के",
+        "image": ""
+      },
+      {
+        "text": "1/चाल के",
+        "image": ""
+      },
+      {
+        "text": "इनमें से कोई नहीं",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "दूरी = चाल × समय (अतः दूरी ∝ चाल)।",
+    "solution_image": ""
+  },
+  {
+    "question": "120 km की दूरी को 40 km/h से तय करने में कितना समय लगेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 घंटे",
+        "image": ""
+      },
+      {
+        "text": "3 घंटे",
+        "image": ""
+      },
+      {
+        "text": "4 घंटे",
+        "image": ""
+      },
+      {
+        "text": "5 घंटे",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "120 / 40 = 3 घंटे।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक कार 1 सेकंड में 20 मीटर चलती है। उसकी चाल km/h में क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "60 km/h",
+        "image": ""
+      },
+      {
+        "text": "72 km/h",
+        "image": ""
+      },
+      {
+        "text": "80 km/h",
+        "image": ""
+      },
+      {
+        "text": "90 km/h",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "20 × 18/5 = 72 km/h।",
+    "solution_image": ""
+  }
+]
