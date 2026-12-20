@@ -1,0 +1,752 @@
+[
+  {
+    "question": "यदि x + 1/x = 5 हो, तो x² + 1/x² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "23",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "x² + 1/x² = (x + 1/x)² - 2 = 25 - 2 = 23।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x - 1/x = 4 हो, तो x² + 1/x² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "20",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "x² + 1/x² = (x - 1/x)² + 2 = 16 + 2 = 18।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x + 1/x = 3 हो, तो x³ + 1/x³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "18",
+        "image": ""
+      },
+      {
+        "text": "21",
+        "image": ""
+      },
+      {
+        "text": "27",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "x³ + 1/x³ = k³ - 3k = 27 - 9 = 18।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x - 1/x = 2 हो, तो x³ - 1/x³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "x³ - 1/x³ = k³ + 3k = 8 + 6 = 14।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a + b = 7 और ab = 12 हो, तो a² + b² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "35",
+        "image": ""
+      },
+      {
+        "text": "49",
+        "image": ""
+      },
+      {
+        "text": "61",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "a² + b² = (a + b)² - 2ab = 49 - 24 = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a - b = 3 और ab = 10 हो, तो a² + b² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "19",
+        "image": ""
+      },
+      {
+        "text": "29",
+        "image": ""
+      },
+      {
+        "text": "39",
+        "image": ""
+      },
+      {
+        "text": "49",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "a² + b² = (a - b)² + 2ab = 9 + 20 = 29।",
+    "solution_image": ""
+  },
+  {
+    "question": "(a + b)² - (a - b)² का मान सदैव किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2(a² + b²)",
+        "image": ""
+      },
+      {
+        "text": "4ab",
+        "image": ""
+      },
+      {
+        "text": "2ab",
+        "image": ""
+      },
+      {
+        "text": "a² - b²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(a²+2ab+b²) - (a²-2ab+b²) = 4ab।",
+    "solution_image": ""
+  },
+  {
+    "question": "(a + b)² + (a - b)² का मान सदैव किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "4ab",
+        "image": ""
+      },
+      {
+        "text": "2(a² + b²)",
+        "image": ""
+      },
+      {
+        "text": "2ab",
+        "image": ""
+      },
+      {
+        "text": "a² + b²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(a²+2ab+b²) + (a²-2ab+b²) = 2(a² + b²)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a + b + c = 0 हो, तो a³ + b³ + c³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "3abc",
+        "image": ""
+      },
+      {
+        "text": "abc",
+        "image": ""
+      },
+      {
+        "text": "a² + b² + c²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "महत्वपूर्ण सर्वसमिका: यदि a + b + c = 0, तो a³ + b³ + c³ = 3abc।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x + 1/x = 2 हो, तो x¹⁰⁰ + 1/x¹⁰⁰ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "100",
+        "image": ""
+      },
+      {
+        "text": "200",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "x + 1/x = 2 केवल x = 1 पर संभव है। अतः 1¹⁰⁰ + 1/1¹⁰⁰ = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x + 1/x = -2 हो, तो x⁹⁹ + 1/x⁹⁹ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "-2",
+        "image": ""
+      },
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "x + 1/x = -2 ⇒ x = -1। विषम घात पर (-1)⁹⁹ + (-1)⁹⁹ = -2।",
+    "solution_image": ""
+  },
+  {
+    "question": "समीकरण x² - 5x + 6 = 0 के मूल (Roots) क्या होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "2, 3",
+        "image": ""
+      },
+      {
+        "text": "-2, -3",
+        "image": ""
+      },
+      {
+        "text": "1, 6",
+        "image": ""
+      },
+      {
+        "text": "-1, 6",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(x - 2)(x - 3) = 0 ⇒ x = 2, 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "द्विघात समीकरण ax² + bx + c = 0 के मूलों का योग क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "b/a",
+        "image": ""
+      },
+      {
+        "text": "-b/a",
+        "image": ""
+      },
+      {
+        "text": "c/a",
+        "image": ""
+      },
+      {
+        "text": "-c/a",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "मूलों का योग (α + β) = -b/a और गुणनफल (αβ) = c/a।",
+    "solution_image": ""
+  },
+  {
+    "question": "द्विघात समीकरण 2x² - 7x + 3 = 0 के मूलों का गुणनफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "7/2",
+        "image": ""
+      },
+      {
+        "text": "-7/2",
+        "image": ""
+      },
+      {
+        "text": "3/2",
+        "image": ""
+      },
+      {
+        "text": "-3/2",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "गुणनफल = c/a = 3/2।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 3x - 7 = 2x + 5 हो, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "14",
+        "image": ""
+      },
+      {
+        "text": "-2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3x - 2x = 5 + 7 ⇒ x = 12।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x + y = 10 और x - y = 4 हो, तो x और y के मान क्रमशः क्या होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "6, 4",
+        "image": ""
+      },
+      {
+        "text": "7, 3",
+        "image": ""
+      },
+      {
+        "text": "8, 2",
+        "image": ""
+      },
+      {
+        "text": "5, 5",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "x = (10+4)/2 = 7, y = (10-4)/2 = 3।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a² - b² = 40 और a - b = 4 हो, तो a + b का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "8",
+        "image": ""
+      },
+      {
+        "text": "10",
+        "image": ""
+      },
+      {
+        "text": "12",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(a+b)(a-b) = 40 ⇒ a + b = 40/4 = 10।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 2x + 3y = 12 और xy = 6 हो, तो 4x² + 9y² का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "72",
+        "image": ""
+      },
+      {
+        "text": "84",
+        "image": ""
+      },
+      {
+        "text": "108",
+        "image": ""
+      },
+      {
+        "text": "144",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(2x+3y)² = 4x² + 9y² + 12xy ⇒ 144 = 4x² + 9y² + 72 ⇒ 72।",
+    "solution_image": ""
+  },
+  {
+    "question": "समीकरण x² - 9 = 0 का हल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "-3",
+        "image": ""
+      },
+      {
+        "text": "±3",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "x² = 9 ⇒ x = +3 या -3।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि a = 2, b = 3, c = -5 हो, तो a³ + b³ + c³ का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "-90",
+        "image": ""
+      },
+      {
+        "text": "90",
+        "image": ""
+      },
+      {
+        "text": "-30",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "a+b+c = 2+3-5 = 0 ⇒ a³+b³+c³ = 3abc = 3(2)(3)(-5) = -90।",
+    "solution_image": ""
+  },
+  {
+    "question": "द्विघात समीकरण के मूल वास्तविक और बराबर होने की शर्त क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "b² - 4ac > 0",
+        "image": ""
+      },
+      {
+        "text": "b² - 4ac = 0",
+        "image": ""
+      },
+      {
+        "text": "b² - 4ac < 0",
+        "image": ""
+      },
+      {
+        "text": "b² + 4ac = 0",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "विविक्तकर (Discriminant) D = b² - 4ac = 0 होने पर मूल वास्तविक और समान होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "x + 2 से बहुपद x² + 5x + 6 को भाग देने पर शेषफल क्या बचेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "0",
+        "image": ""
+      },
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "-2",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "x = -2 रखने पर: (-2)² + 5(-2) + 6 = 4 - 10 + 6 = 0।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि (x - 1) बहुपद x³ - 2x² + kx - 1 का गुणनखंड है, तो k का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "-2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "x = 1 रखने पर: 1 - 2 + k - 1 = 0 ⇒ k = 2।",
+    "solution_image": ""
+  },
+  {
+    "question": "a³ - b³ का सही गुणनखंड क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "(a - b)(a² + ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a - b)(a² - ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a + b)(a² - ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a - b)³",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "a³ - b³ = (a - b)(a² + ab + b²)।",
+    "solution_image": ""
+  },
+  {
+    "question": "a³ + b³ का सही गुणनखंड क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "(a + b)(a² + ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a + b)(a² - ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a - b)(a² + ab + b²)",
+        "image": ""
+      },
+      {
+        "text": "(a + b)³",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "a³ + b³ = (a + b)(a² - ab + b²)।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x/2 + x/3 = 5 हो, तो x का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "8",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(3x + 2x)/6 = 5 ⇒ 5x = 30 ⇒ x = 6।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो चरों वाले रैखिक समीकरणों a₁x + b₁y + c₁ = 0 और a₂x + b₂y + c₂ = 0 का अद्वितीय हल (Unique Solution) कब होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "a₁/a₂ ≠ b₁/b₂",
+        "image": ""
+      },
+      {
+        "text": "a₁/a₂ = b₁/b₂ = c₁/c₂",
+        "image": ""
+      },
+      {
+        "text": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+        "image": ""
+      },
+      {
+        "text": "कोई नहीं",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "a₁/a₂ ≠ b₁/b₂ होने पर रेखाएँ एक बिंदु पर प्रतिच्छेद करती हैं और अद्वितीय हल होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि 4x² - 12x + k एक पूर्ण वर्ग है, तो k का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      },
+      {
+        "text": "16",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(2x - 3)² = 4x² - 12x + 9 ⇒ k = 9।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि x = 3 और y = 2 हो, तो x² + y² + 2xy का मान क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "13",
+        "image": ""
+      },
+      {
+        "text": "25",
+        "image": ""
+      },
+      {
+        "text": "19",
+        "image": ""
+      },
+      {
+        "text": "36",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(x + y)² = (3 + 2)² = 25।",
+    "solution_image": ""
+  },
+  {
+    "question": "व्यंजक (x² - 4)/(x - 2) का सरलतम रूप क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "x - 2",
+        "image": ""
+      },
+      {
+        "text": "x + 2",
+        "image": ""
+      },
+      {
+        "text": "x + 4",
+        "image": ""
+      },
+      {
+        "text": "2x",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "(x-2)(x+2)/(x-2) = x + 2।",
+    "solution_image": ""
+  }
+]

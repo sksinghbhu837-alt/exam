@@ -1,0 +1,752 @@
+[
+  {
+    "question": "एक आयत की लंबाई 12 cm और चौड़ाई 8 cm है। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "40 cm²",
+        "image": ""
+      },
+      {
+        "text": "80 cm²",
+        "image": ""
+      },
+      {
+        "text": "96 cm²",
+        "image": ""
+      },
+      {
+        "text": "104 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "क्षेत्रफल = लंबाई × चौड़ाई = 12 × 8 = 96 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "उपरोक्त आयत (12 cm × 8 cm) का परिमाप (Perimeter) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "20 cm",
+        "image": ""
+      },
+      {
+        "text": "32 cm",
+        "image": ""
+      },
+      {
+        "text": "40 cm",
+        "image": ""
+      },
+      {
+        "text": "48 cm",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "परिमाप = 2(l + b) = 2(12 + 8) = 40 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग की भुजा 10 cm है। इसका क्षेत्रफल और परिमाप क्रमशः क्या होंगे?",
+    "image": "",
+    "options": [
+      {
+        "text": "100 cm², 40 cm",
+        "image": ""
+      },
+      {
+        "text": "40 cm², 100 cm",
+        "image": ""
+      },
+      {
+        "text": "50 cm², 40 cm",
+        "image": ""
+      },
+      {
+        "text": "100 cm², 20 cm",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "क्षेत्रफल = a² = 100, परिमाप = 4a = 40।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग के विकर्ण (Diagonal) की लंबाई क्या होती है यदि भुजा 'a' हो?",
+    "image": "",
+    "options": [
+      {
+        "text": "2a",
+        "image": ""
+      },
+      {
+        "text": "a√2",
+        "image": ""
+      },
+      {
+        "text": "a√3",
+        "image": ""
+      },
+      {
+        "text": "a/√2",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "विकर्ण = भुजा × √2 = a√2।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त की त्रिज्या 7 cm है। इसका क्षेत्रफल क्या होगा? (π = 22/7)",
+    "image": "",
+    "options": [
+      {
+        "text": "44 cm²",
+        "image": ""
+      },
+      {
+        "text": "144 cm²",
+        "image": ""
+      },
+      {
+        "text": "154 cm²",
+        "image": ""
+      },
+      {
+        "text": "164 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "πr² = (22/7) × 7 × 7 = 154 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "7 cm त्रिज्या वाले वृत्त की परिधि (Circumference) कितनी होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "22 cm",
+        "image": ""
+      },
+      {
+        "text": "44 cm",
+        "image": ""
+      },
+      {
+        "text": "66 cm",
+        "image": ""
+      },
+      {
+        "text": "88 cm",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2πr = 2 × (22/7) × 7 = 44 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज का आधार 10 cm और ऊँचाई 6 cm है। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "20 cm²",
+        "image": ""
+      },
+      {
+        "text": "30 cm²",
+        "image": ""
+      },
+      {
+        "text": "45 cm²",
+        "image": ""
+      },
+      {
+        "text": "60 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "½ × आधार × ऊँचाई = ½ × 10 × 6 = 30 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "समबाहु त्रिभुज (भुजा = a) के क्षेत्रफल का सूत्र क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "(√3/2)a²",
+        "image": ""
+      },
+      {
+        "text": "(√3/4)a²",
+        "image": ""
+      },
+      {
+        "text": "½ a²",
+        "image": ""
+      },
+      {
+        "text": "a²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समबाहु त्रिभुज का क्षेत्रफल = (√3/4) × भुजा²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समचतुर्भुज (Rhombus) के विकर्ण 6 cm और 8 cm हैं। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "14 cm²",
+        "image": ""
+      },
+      {
+        "text": "24 cm²",
+        "image": ""
+      },
+      {
+        "text": "36 cm²",
+        "image": ""
+      },
+      {
+        "text": "48 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्षेत्रफल = ½ × d₁ × d₂ = ½ × 6 × 8 = 24 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समलंब चतुर्भुज (Trapezium) का क्षेत्रफल क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "½ × समांतर भुजाओं का योग × ऊँचाई",
+        "image": ""
+      },
+      {
+        "text": "आधार × ऊँचाई",
+        "image": ""
+      },
+      {
+        "text": "लंबाई × चौड़ाई",
+        "image": ""
+      },
+      {
+        "text": "d₁ × d₂",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "क्षेत्रफल = ½ (a + b) × h।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग का क्षेत्रफल 64 cm² है। इसका परिमाप क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "16 cm",
+        "image": ""
+      },
+      {
+        "text": "24 cm",
+        "image": ""
+      },
+      {
+        "text": "32 cm",
+        "image": ""
+      },
+      {
+        "text": "64 cm",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "भुजा = √64 = 8 cm। परिमाप = 4 × 8 = 32 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त की परिधि 88 cm है। इसकी त्रिज्या क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "7 cm",
+        "image": ""
+      },
+      {
+        "text": "14 cm",
+        "image": ""
+      },
+      {
+        "text": "21 cm",
+        "image": ""
+      },
+      {
+        "text": "28 cm",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "2 × (22/7) × r = 88 ⇒ r = 14 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक आयताकार कमरे की लंबाई 4 m और चौड़ाई 3 m है। इसके विकर्ण की लंबाई क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "5 m",
+        "image": ""
+      },
+      {
+        "text": "6 m",
+        "image": ""
+      },
+      {
+        "text": "7 m",
+        "image": ""
+      },
+      {
+        "text": "12 m",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "√(4² + 3²) = √25 = 5 m।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समबाहु त्रिभुज की भुजा 4 cm है। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "4√3 cm²",
+        "image": ""
+      },
+      {
+        "text": "8√3 cm²",
+        "image": ""
+      },
+      {
+        "text": "16√3 cm²",
+        "image": ""
+      },
+      {
+        "text": "2√3 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "(√3/4) × 16 = 4√3 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त का व्यास 28 cm है। इसका क्षेत्रफल कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "154 cm²",
+        "image": ""
+      },
+      {
+        "text": "308 cm²",
+        "image": ""
+      },
+      {
+        "text": "616 cm²",
+        "image": ""
+      },
+      {
+        "text": "1232 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "r = 14 cm। πr² = (22/7) × 14 × 14 = 616 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी वर्ग की भुजा दोगुनी कर दी जाए, तो उसका क्षेत्रफल कितने गुना हो जाएगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "दोगुना",
+        "image": ""
+      },
+      {
+        "text": "तीन गुना",
+        "image": ""
+      },
+      {
+        "text": "चार गुना",
+        "image": ""
+      },
+      {
+        "text": "आठ गुना",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(2a)² = 4a² (चार गुना)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक अर्धवृत्त (त्रिज्या = r) का परिमाप कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "πr",
+        "image": ""
+      },
+      {
+        "text": "πr + 2r",
+        "image": ""
+      },
+      {
+        "text": "2πr",
+        "image": ""
+      },
+      {
+        "text": "½ πr²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "परिमाप = अर्ध-परिधि (πr) + व्यास (2r)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समांतर चतुर्भुज (Parallelogram) का आधार 15 cm और ऊँचाई 8 cm है। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "60 cm²",
+        "image": ""
+      },
+      {
+        "text": "90 cm²",
+        "image": ""
+      },
+      {
+        "text": "120 cm²",
+        "image": ""
+      },
+      {
+        "text": "150 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "आधार × ऊँचाई = 15 × 8 = 120 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त की त्रिज्या 10% बढ़ाने पर उसके क्षेत्रफल में कितने प्रतिशत वृद्धि होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "10%",
+        "image": ""
+      },
+      {
+        "text": "20%",
+        "image": ""
+      },
+      {
+        "text": "21%",
+        "image": ""
+      },
+      {
+        "text": "25%",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "10 + 10 + (10×10)/100 = 21%।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक त्रिभुज की भुजाएँ 3 cm, 4 cm और 5 cm हैं। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "6 cm²",
+        "image": ""
+      },
+      {
+        "text": "8 cm²",
+        "image": ""
+      },
+      {
+        "text": "10 cm²",
+        "image": ""
+      },
+      {
+        "text": "12 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "यह समकोण त्रिभुज है: ½ × 3 × 4 = 6 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक हेक्टेयर में कितने वर्ग मीटर (m²) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "100 m²",
+        "image": ""
+      },
+      {
+        "text": "1000 m²",
+        "image": ""
+      },
+      {
+        "text": "10,000 m²",
+        "image": ""
+      },
+      {
+        "text": "1,00,000 m²",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1 हेक्टेयर = 100 m × 100 m = 10,000 m²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग का विकर्ण 10 cm है। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "25 cm²",
+        "image": ""
+      },
+      {
+        "text": "50 cm²",
+        "image": ""
+      },
+      {
+        "text": "75 cm²",
+        "image": ""
+      },
+      {
+        "text": "100 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "क्षेत्रफल = d²/2 = 100/2 = 50 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त के त्रिज्यखंड (Sector) के क्षेत्रफल का सूत्र क्या है यदि केंद्रीय कोण θ हो?",
+    "image": "",
+    "options": [
+      {
+        "text": "(θ/360) × πr²",
+        "image": ""
+      },
+      {
+        "text": "(θ/180) × πr²",
+        "image": ""
+      },
+      {
+        "text": "(θ/360) × 2πr",
+        "image": ""
+      },
+      {
+        "text": "πr²h",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "त्रिज्यखंड का क्षेत्रफल = (θ/360°) × πr²।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समबाहु त्रिभुज की ऊँचाई (भुजा = a) का सूत्र क्या है?",
+    "image": "",
+    "options": [
+      {
+        "text": "(√3/2)a",
+        "image": ""
+      },
+      {
+        "text": "(√3/4)a",
+        "image": ""
+      },
+      {
+        "text": "a√2",
+        "image": ""
+      },
+      {
+        "text": "a/2",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "ऊँचाई h = (√3/2)a।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पहिया की त्रिज्या 7 cm है। 10 चक्कर लगाने में वह कितनी दूरी तय करेगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "44 cm",
+        "image": ""
+      },
+      {
+        "text": "220 cm",
+        "image": ""
+      },
+      {
+        "text": "440 cm",
+        "image": ""
+      },
+      {
+        "text": "880 cm",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "1 चक्कर = परिधि = 44 cm। 10 चक्कर = 440 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो संकेन्द्रीय वृत्तों (त्रिज्या R और r) के बीच बने वलय (Ring) का क्षेत्रफल क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "π(R - r)²",
+        "image": ""
+      },
+      {
+        "text": "π(R² - r²)",
+        "image": ""
+      },
+      {
+        "text": "2π(R - r)",
+        "image": ""
+      },
+      {
+        "text": "π(R + r)",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बड़े वृत्त का क्षेत्रफल - छोटे वृत्त का क्षेत्रफल = π(R² - r²)।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक आयत का परिमाप 40 cm और लंबाई 12 cm है। इसकी चौड़ाई क्या होगी?",
+    "image": "",
+    "options": [
+      {
+        "text": "6 cm",
+        "image": ""
+      },
+      {
+        "text": "8 cm",
+        "image": ""
+      },
+      {
+        "text": "10 cm",
+        "image": ""
+      },
+      {
+        "text": "12 cm",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "l + b = 20 ⇒ b = 20 - 12 = 8 cm।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वर्ग और एक आयत का परिमाप बराबर है। किसका क्षेत्रफल अधिक होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "आयत का",
+        "image": ""
+      },
+      {
+        "text": "वर्ग का",
+        "image": ""
+      },
+      {
+        "text": "दोनों बराबर होंगे",
+        "image": ""
+      },
+      {
+        "text": "तय नहीं किया जा सकता",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समान परिमाप होने पर वर्ग का क्षेत्रफल आयत से सदैव अधिक होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समद्विबाहु समकोण त्रिभुज की समान भुजाएँ 6 cm हैं। इसका क्षेत्रफल क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "12 cm²",
+        "image": ""
+      },
+      {
+        "text": "18 cm²",
+        "image": ""
+      },
+      {
+        "text": "24 cm²",
+        "image": ""
+      },
+      {
+        "text": "36 cm²",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "½ × 6 × 6 = 18 cm²।",
+    "solution_image": ""
+  },
+  {
+    "question": "हीरोन के सूत्र (Heron's Formula) में अर्ध-परिमाप (s) का मान क्या होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "a + b + c",
+        "image": ""
+      },
+      {
+        "text": "(a + b + c) / 2",
+        "image": ""
+      },
+      {
+        "text": "(a + b + c) / 3",
+        "image": ""
+      },
+      {
+        "text": "2(a + b + c)",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "s = (a + b + c) / 2। क्षेत्रफल = √[s(s-a)(s-b)(s-c)]।",
+    "solution_image": ""
+  }
+]

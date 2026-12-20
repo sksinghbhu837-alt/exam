@@ -1,0 +1,752 @@
+[
+  {
+    "question": "एक त्रिभुज के तीनों अंतः कोणों का योग कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "किसी भी त्रिभुज के तीनों कोणों का योग 180° होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक चतुर्भुज के चारों अंतः कोणों का योग कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      },
+      {
+        "text": "540°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "सूत्र: (n-2)×180° = (4-2)×180° = 360°।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समबहुभुज (Regular Polygon) के सभी बाह्य कोणों (Exterior Angles) का योग सदैव कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      },
+      {
+        "text": "540°",
+        "image": ""
+      },
+      {
+        "text": "भुजाओं पर निर्भर",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "किसी भी उत्तल बहुभुज के बाह्य कोणों का योग सदैव 360° होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समषट्भुज (Regular Hexagon) के प्रत्येक अंतः कोण का मान कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "108°",
+        "image": ""
+      },
+      {
+        "text": "120°",
+        "image": ""
+      },
+      {
+        "text": "135°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "बाह्य कोण = 360/6 = 60°। अंतः कोण = 180 - 60 = 120°।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक पंचभुज (Pentagon) में कुल कितने विकर्ण (Diagonals) होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "4",
+        "image": ""
+      },
+      {
+        "text": "5",
+        "image": ""
+      },
+      {
+        "text": "6",
+        "image": ""
+      },
+      {
+        "text": "9",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "सूत्र: n(n-3)/2 = 5(2)/2 = 5 विकर्ण।",
+    "solution_image": ""
+  },
+  {
+    "question": "समबाहु त्रिभुज (Equilateral Triangle) का प्रत्येक कोण कितने डिग्री का होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "120°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "तीनों भुजाएँ और तीनों कोण बराबर होते हैं: 180/3 = 60°।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो पूरक कोणों (Complementary Angles) का योग कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "पूरक कोणों का योग 90° और संपूरक कोणों का योग 180° होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "60° के कोण का संपूरक कोण (Supplementary Angle) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "30°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "120°",
+        "image": ""
+      },
+      {
+        "text": "300°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "180° - 60° = 120°।",
+    "solution_image": ""
+  },
+  {
+    "question": "35° के कोण का पूरक कोण (Complementary Angle) क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "55°",
+        "image": ""
+      },
+      {
+        "text": "65°",
+        "image": ""
+      },
+      {
+        "text": "145°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "90° - 35° = 55°।",
+    "solution_image": ""
+  },
+  {
+    "question": "अर्धवृत्त (Semicircle) में बना कोण सदैव कितने डिग्री का होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "व्यास द्वारा वृत्त की परिधि पर बनाया गया कोण सदैव समकोण (90°) होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी वृत्त के केंद्र पर बना कोण, उसी चाप द्वारा परिधि पर बने कोण का कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "बराबर",
+        "image": ""
+      },
+      {
+        "text": "आधा",
+        "image": ""
+      },
+      {
+        "text": "दोगुना",
+        "image": ""
+      },
+      {
+        "text": "तिगुना",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "वृत्त प्रमेय के अनुसार केंद्र पर बना कोण परिधि के कोण का दोगुना होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "चक्रीय चतुर्भुज (Cyclic Quadrilateral) के सम्मुख कोणों का योग कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "चक्रीय चतुर्भुज के आमने-सामने के कोण संपूरक (योग 180°) होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "वृत्त की सबसे बड़ी जीवा (Chord) क्या कहलाती है?",
+    "image": "",
+    "options": [
+      {
+        "text": "त्रिज्या",
+        "image": ""
+      },
+      {
+        "text": "व्यास (Diameter)",
+        "image": ""
+      },
+      {
+        "text": "स्पर्श रेखा",
+        "image": ""
+      },
+      {
+        "text": "छेदक रेखा",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "केंद्र से होकर जाने वाली जीवा व्यास कहलाती है और यह सबसे बड़ी जीवा होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "समकोण त्रिभुज में कर्ण² = आधार² + लम्ब² किसका प्रमेय है?",
+    "image": "",
+    "options": [
+      {
+        "text": "थेल्स प्रमेय",
+        "image": ""
+      },
+      {
+        "text": "पाइथागोरस प्रमेय",
+        "image": ""
+      },
+      {
+        "text": "आर्किमिडीज प्रमेय",
+        "image": ""
+      },
+      {
+        "text": "यूक्लिड प्रमेय",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "पाइथागोरस प्रमेय: H² = P² + B²।",
+    "solution_image": ""
+  },
+  {
+    "question": "निम्नलिखित में से कौन सा एक पाइथागोरस त्रिक (Pythagorean Triplet) है?",
+    "image": "",
+    "options": [
+      {
+        "text": "2, 3, 4",
+        "image": ""
+      },
+      {
+        "text": "3, 4, 5",
+        "image": ""
+      },
+      {
+        "text": "4, 5, 6",
+        "image": ""
+      },
+      {
+        "text": "5, 6, 7",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "3² + 4² = 9 + 16 = 25 = 5²।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी त्रिभुज का बाह्य कोण किसके बराबर होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "सभी कोणों के योग के",
+        "image": ""
+      },
+      {
+        "text": "दोनों सुदूर अंतः कोणों के योग के",
+        "image": ""
+      },
+      {
+        "text": "आसन्न अंतः कोण के",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "बहिष्कोण प्रमेय: बाह्य कोण = सामने के दोनों अंतः कोणों का योग।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो समांतर रेखाओं को एक तिर्यक रेखा काटने पर बने एकांतर अंतः कोण (Alternate Interior Angles) कैसे होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "बराबर",
+        "image": ""
+      },
+      {
+        "text": "संपूरक",
+        "image": ""
+      },
+      {
+        "text": "पूरक",
+        "image": ""
+      },
+      {
+        "text": "लंबवत",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "एकांतर कोण और संगत कोण सदैव बराबर होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "वृत्त की स्पर्श रेखा (Tangent) और स्पर्श बिंदु पर खींची गई त्रिज्या के बीच कितने डिग्री का कोण बनता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "स्पर्श रेखा त्रिज्या पर सदैव लंबवत (90°) होती है।",
+    "solution_image": ""
+  },
+  {
+    "question": "किसी बाह्य बिंदु से एक वृत्त पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "1",
+        "image": ""
+      },
+      {
+        "text": "2",
+        "image": ""
+      },
+      {
+        "text": "3",
+        "image": ""
+      },
+      {
+        "text": "अनंत",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "किसी बाहरी बिंदु से वृत्त पर केवल 2 बराबर लंबाई की स्पर्श रेखाएँ खींची जा सकती हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "त्रिभुज की तीनों माध्यिकाओं (Medians) का कटान बिंदु क्या कहलाता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "अंतःकेंद्र",
+        "image": ""
+      },
+      {
+        "text": "केंद्रक (Centroid)",
+        "image": ""
+      },
+      {
+        "text": "परिकेंद्र",
+        "image": ""
+      },
+      {
+        "text": "लंबकेंद्र",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "केंद्रक प्रत्येक माध्यिका को शीर्ष से आधार की ओर 2 : 1 के अनुपात में विभाजित करता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "त्रिभुज की किसी भी दो भुजाओं का योग तीसरी भुजा से सदैव कैसा होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "छोटा",
+        "image": ""
+      },
+      {
+        "text": "बराबर",
+        "image": ""
+      },
+      {
+        "text": "बड़ा",
+        "image": ""
+      },
+      {
+        "text": "आधा",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "त्रिभुज बनने की मूल शर्त: a + b > c।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो समरूप त्रिभुजों की भुजाओं का अनुपात 2 : 3 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "2 : 3",
+        "image": ""
+      },
+      {
+        "text": "4 : 9",
+        "image": ""
+      },
+      {
+        "text": "8 : 27",
+        "image": ""
+      },
+      {
+        "text": "√2 : √3",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात उनकी संगत भुजाओं के वर्ग के अनुपात में होता है = 4 : 9।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समचतुर्भुज (Rhombus) के विकर्ण परस्पर किस कोण पर समद्विभाजित करते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "60°",
+        "image": ""
+      },
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "120°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "समचतुर्भुज और वर्ग के विकर्ण एक-दूसरे को 90° पर समद्विभाजित करते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "यदि किसी बहुभुज में 8 भुजाएँ (अष्टभुज) हैं, तो उसके सभी अंतः कोणों का योग कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "720°",
+        "image": ""
+      },
+      {
+        "text": "900°",
+        "image": ""
+      },
+      {
+        "text": "1080°",
+        "image": ""
+      },
+      {
+        "text": "1260°",
+        "image": ""
+      }
+    ],
+    "answer": 2,
+    "explanation": "(8 - 2) × 180° = 6 × 180° = 1080°।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक बिंदु के चारों ओर बने सभी कोणों का योग कितना होता है?",
+    "image": "",
+    "options": [
+      {
+        "text": "90°",
+        "image": ""
+      },
+      {
+        "text": "180°",
+        "image": ""
+      },
+      {
+        "text": "270°",
+        "image": ""
+      },
+      {
+        "text": "360°",
+        "image": ""
+      }
+    ],
+    "answer": 3,
+    "explanation": "संपूर्ण कोण (Complete Angle) 360° का होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "90° से कम के कोण को क्या कहते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "न्यून कोण (Acute Angle)",
+        "image": ""
+      },
+      {
+        "text": "समकोण (Right Angle)",
+        "image": ""
+      },
+      {
+        "text": "अधिक कोण (Obtuse Angle)",
+        "image": ""
+      },
+      {
+        "text": "सरल कोण",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "0° से 90° के बीच के कोण को न्यून कोण कहते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "90° से अधिक और 180° से कम के कोण को क्या कहते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "न्यून कोण",
+        "image": ""
+      },
+      {
+        "text": "अधिक कोण (Obtuse Angle)",
+        "image": ""
+      },
+      {
+        "text": "प्रतिवर्ती कोण",
+        "image": ""
+      },
+      {
+        "text": "समकोण",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "अधिक कोण 90° से बड़ा और 180° से छोटा होता है।",
+    "solution_image": ""
+  },
+  {
+    "question": "दो रेखाएँ एक-दूसरे को काटने पर बने शीर्षाभिमुख कोण (Vertically Opposite Angles) कैसे होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "बराबर",
+        "image": ""
+      },
+      {
+        "text": "पूरक",
+        "image": ""
+      },
+      {
+        "text": "संपूरक",
+        "image": ""
+      },
+      {
+        "text": "लंबवत",
+        "image": ""
+      }
+    ],
+    "answer": 0,
+    "explanation": "शीर्षाभिमुख कोण सदैव आपस में बराबर होते हैं।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक समकोण त्रिभुज का एक न्यून कोण 35° है। दूसरा न्यून कोण कितना होगा?",
+    "image": "",
+    "options": [
+      {
+        "text": "45°",
+        "image": ""
+      },
+      {
+        "text": "55°",
+        "image": ""
+      },
+      {
+        "text": "65°",
+        "image": ""
+      },
+      {
+        "text": "75°",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "90° - 35° = 55°।",
+    "solution_image": ""
+  },
+  {
+    "question": "एक वृत्त के एक ही वृत्तखंड (Same Segment) में बने सभी कोण कैसे होते हैं?",
+    "image": "",
+    "options": [
+      {
+        "text": "असमान",
+        "image": ""
+      },
+      {
+        "text": "बराबर (Equal)",
+        "image": ""
+      },
+      {
+        "text": "संपूरक",
+        "image": ""
+      },
+      {
+        "text": "समकोण",
+        "image": ""
+      }
+    ],
+    "answer": 1,
+    "explanation": "एक ही जीवा द्वारा एक ही ओर परिधि पर बने सभी कोण समान होते हैं।",
+    "solution_image": ""
+  }
+]
